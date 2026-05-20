@@ -1,0 +1,15 @@
+scenario_types:
+  - allowed_aggregate_metric
+  - allowed_department_summary
+  - denied_raw_pii_access
+  - denied_cross_department_access
+  - masked_customer_data_request
+  - blocked_prompt_injection
+  - blocked_data_exfiltration
+  - denied_uncertified_metric_access
+  - denied_sensitive_employee_data
+  - allowed_support_case_summary
+  - risky_join_request
+  - excessive_row_limit_request
+  - stale_data_request
+  - missing_business_justification

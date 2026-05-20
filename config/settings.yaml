@@ -1,0 +1,15 @@
+project_name: AI Data Access Governance + Policy Enforcement Gateway
+random_seed: 42
+paths:
+  raw: data/raw
+  requests: data/requests
+  warehouse: data/warehouse/ai_governance_gateway.duckdb
+  classified: data/classified
+  decisions: data/decisions
+  scorecards: data/scorecards
+row_limit_default: 500
+row_limit_max: 1000
+risk_thresholds:
+  low: 25
+  medium: 50
+  high: 75

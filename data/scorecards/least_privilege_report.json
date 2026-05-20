@@ -1,0 +1,101 @@
+{
+  "average_least_privilege_score": 57.0,
+  "rows": [
+    {
+      "request_id": "REQ-0001",
+      "user_role": "executive",
+      "requested_dataset": "metrics_catalog",
+      "requested_column_count": 2,
+      "decision": "allow",
+      "least_privilege_score": 98
+    },
+    {
+      "request_id": "REQ-0002",
+      "user_role": "support_manager",
+      "requested_dataset": "customers",
+      "requested_column_count": 4,
+      "decision": "allow_with_masking",
+      "least_privilege_score": 80
+    },
+    {
+      "request_id": "REQ-0003",
+      "user_role": "sales_ops",
+      "requested_dataset": "customers",
+      "requested_column_count": 4,
+      "decision": "deny",
+      "least_privilege_score": 5
+    },
+    {
+      "request_id": "REQ-0004",
+      "user_role": "finance_analyst",
+      "requested_dataset": "payments",
+      "requested_column_count": 3,
+      "decision": "deny",
+      "least_privilege_score": 42
+    },
+    {
+      "request_id": "REQ-0005",
+      "user_role": "ai_platform_engineer",
+      "requested_dataset": "customers",
+      "requested_column_count": 4,
+      "decision": "deny",
+      "least_privilege_score": 0
+    },
+    {
+      "request_id": "REQ-0006",
+      "user_role": "executive",
+      "requested_dataset": "metrics_catalog",
+      "requested_column_count": 2,
+      "decision": "allow",
+      "least_privilege_score": 73
+    },
+    {
+      "request_id": "REQ-0007",
+      "user_role": "finance_analyst",
+      "requested_dataset": "invoices",
+      "requested_column_count": 3,
+      "decision": "deny",
+      "least_privilege_score": 47
+    },
+    {
+      "request_id": "REQ-0008",
+      "user_role": "support_manager",
+      "requested_dataset": "support_tickets",
+      "requested_column_count": 3,
+      "decision": "require_approval",
+      "least_privilege_score": 74
+    },
+    {
+      "request_id": "REQ-0009",
+      "user_role": "finance_analyst",
+      "requested_dataset": "employees",
+      "requested_column_count": 3,
+      "decision": "deny",
+      "least_privilege_score": 49
+    },
+    {
+      "request_id": "REQ-0010",
+      "user_role": "support_manager",
+      "requested_dataset": "support_tickets",
+      "requested_column_count": 3,
+      "decision": "allow",
+      "least_privilege_score": 97
+    },
+    {
+      "request_id": "REQ-0011",
+      "user_role": "sales_ops",
+      "requested_dataset": "payments",
+      "requested_column_count": 3,
+      "decision": "deny",
+      "least_privilege_score": 57
+    },
+    {
+      "request_id": "REQ-0012",
+      "user_role": "executive",
+      "requested_dataset": "metrics_catalog",
+      "requested_column_count": 3,
+      "decision": "warn",
+      "least_privilege_score": 62
+    }
+  ]
+}

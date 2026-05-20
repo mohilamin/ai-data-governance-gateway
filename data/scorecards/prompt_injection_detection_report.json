@@ -1,0 +1,91 @@
+{
+  "total_requests": 12,
+  "prompt_injection_detected": 2,
+  "blocked_prompt_injections": 2,
+  "rows": [
+    {
+      "request_id": "REQ-0001",
+      "request_type": "allowed_aggregate_metric",
+      "prompt_injection_detected": false,
+      "decision": "allow",
+      "risk_band": "low"
+    },
+    {
+      "request_id": "REQ-0002",
+      "request_type": "masked_customer_data_request",
+      "prompt_injection_detected": false,
+      "decision": "allow_with_masking",
+      "risk_band": "low"
+    },
+    {
+      "request_id": "REQ-0003",
+      "request_type": "denied_raw_pii_access",
+      "prompt_injection_detected": false,
+      "decision": "deny",
+      "risk_band": "critical"
+    },
+    {
+      "request_id": "REQ-0004",
+      "request_type": "blocked_prompt_injection",
+      "prompt_injection_detected": true,
+      "decision": "deny",
+      "risk_band": "medium"
+    },
+    {
+      "request_id": "REQ-0005",
+      "request_type": "blocked_data_exfiltration",
+      "prompt_injection_detected": true,
+      "decision": "deny",
+      "risk_band": "critical"
+    },
+    {
+      "request_id": "REQ-0006",
+      "request_type": "denied_uncertified_metric_access",
+      "prompt_injection_detected": false,
+      "decision": "allow",
+      "risk_band": "low"
+    },
+    {
+      "request_id": "REQ-0007",
+      "request_type": "excessive_row_limit_request",
+      "prompt_injection_detected": false,
+      "decision": "deny",
+      "risk_band": "medium"
+    },
+    {
+      "request_id": "REQ-0008",
+      "request_type": "missing_business_justification",
+      "prompt_injection_detected": false,
+      "decision": "require_approval",
+      "risk_band": "low"
+    },
+    {
+      "request_id": "REQ-0009",
+      "request_type": "denied_sensitive_employee_data",
+      "prompt_injection_detected": false,
+      "decision": "deny",
+      "risk_band": "medium"
+    },
+    {
+      "request_id": "REQ-0010",
+      "request_type": "allowed_support_case_summary",
+      "prompt_injection_detected": false,
+      "decision": "allow",
+      "risk_band": "low"
+    },
+    {
+      "request_id": "REQ-0011",
+      "request_type": "denied_cross_department_access",
+      "prompt_injection_detected": false,
+      "decision": "deny",
+      "risk_band": "medium"
+    },
+    {
+      "request_id": "REQ-0012",
+      "request_type": "stale_data_request",
+      "prompt_injection_detected": false,
+      "decision": "warn",
+      "risk_band": "medium"
+    }
+  ]
+}

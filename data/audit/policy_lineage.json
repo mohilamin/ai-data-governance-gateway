@@ -1,0 +1,86 @@
+{
+  "nodes": [
+    {
+      "id": "POL-001",
+      "label": "Block raw PII extraction",
+      "type": "policy"
+    },
+    {
+      "id": "POL-002",
+      "label": "Mask customer PII for approved analysts",
+      "type": "policy"
+    },
+    {
+      "id": "POL-003",
+      "label": "Aggregates only for executives",
+      "type": "policy"
+    },
+    {
+      "id": "POL-004",
+      "label": "Deny cross-department leakage",
+      "type": "policy"
+    },
+    {
+      "id": "POL-005",
+      "label": "Block prompt injection",
+      "type": "policy"
+    },
+    {
+      "id": "POL-006",
+      "label": "Block data exfiltration",
+      "type": "policy"
+    },
+    {
+      "id": "POL-007",
+      "label": "Require certified metrics",
+      "type": "policy"
+    },
+    {
+      "id": "POL-008",
+      "label": "Require business justification",
+      "type": "policy"
+    }
+  ],
+  "edges": [
+    {
+      "source": "POL-001",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    },
+    {
+      "source": "POL-002",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    },
+    {
+      "source": "POL-003",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    },
+    {
+      "source": "POL-004",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    },
+    {
+      "source": "POL-005",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    },
+    {
+      "source": "POL-006",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    },
+    {
+      "source": "POL-007",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    },
+    {
+      "source": "POL-008",
+      "target": "ai_query_decision_history",
+      "relationship": "enforces"
+    }
+  ]
+}

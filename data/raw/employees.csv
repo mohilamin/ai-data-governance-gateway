@@ -1,0 +1,501 @@
+employee_id,department,role,fake_email,salary_band
+EMP-000001,Support,executive,employee1@synthetic.example,B2
+EMP-000002,Operations,analyst,employee2@synthetic.example,B2
+EMP-000003,Operations,executive,employee3@synthetic.example,B4
+EMP-000004,AI Platform,executive,employee4@synthetic.example,B5
+EMP-000005,Operations,engineer,employee5@synthetic.example,B1
+EMP-000006,Operations,analyst,employee6@synthetic.example,B3
+EMP-000007,Operations,analyst,employee7@synthetic.example,B3
+EMP-000008,Finance,manager,employee8@synthetic.example,B2
+EMP-000009,Support,analyst,employee9@synthetic.example,B3
+EMP-000010,Finance,engineer,employee10@synthetic.example,B3
+EMP-000011,Operations,analyst,employee11@synthetic.example,B5
+EMP-000012,Finance,manager,employee12@synthetic.example,B4
+EMP-000013,Support,manager,employee13@synthetic.example,B5
+EMP-000014,AI Platform,executive,employee14@synthetic.example,B3
+EMP-000015,Sales,manager,employee15@synthetic.example,B5
+EMP-000016,Support,manager,employee16@synthetic.example,B2
+EMP-000017,AI Platform,engineer,employee17@synthetic.example,B5
+EMP-000018,AI Platform,analyst,employee18@synthetic.example,B4
+EMP-000019,Sales,executive,employee19@synthetic.example,B2
+EMP-000020,Operations,analyst,employee20@synthetic.example,B3
+EMP-000021,Sales,executive,employee21@synthetic.example,B5
+EMP-000022,Support,engineer,employee22@synthetic.example,B2
+EMP-000023,Finance,engineer,employee23@synthetic.example,B2
+EMP-000024,AI Platform,manager,employee24@synthetic.example,B2
+EMP-000025,Operations,analyst,employee25@synthetic.example,B5
+EMP-000026,Sales,manager,employee26@synthetic.example,B4
+EMP-000027,Sales,executive,employee27@synthetic.example,B4
+EMP-000028,Operations,executive,employee28@synthetic.example,B5
+EMP-000029,AI Platform,executive,employee29@synthetic.example,B4
+EMP-000030,Finance,engineer,employee30@synthetic.example,B1
+EMP-000031,Operations,analyst,employee31@synthetic.example,B5
+EMP-000032,Support,executive,employee32@synthetic.example,B2
+EMP-000033,Sales,analyst,employee33@synthetic.example,B3
+EMP-000034,Sales,analyst,employee34@synthetic.example,B3
+EMP-000035,AI Platform,manager,employee35@synthetic.example,B5
+EMP-000036,Finance,manager,employee36@synthetic.example,B3
+EMP-000037,Support,engineer,employee37@synthetic.example,B4
+EMP-000038,Support,manager,employee38@synthetic.example,B5
+EMP-000039,Operations,analyst,employee39@synthetic.example,B4
+EMP-000040,Operations,engineer,employee40@synthetic.example,B5
+EMP-000041,Support,executive,employee41@synthetic.example,B3
+EMP-000042,Operations,engineer,employee42@synthetic.example,B2
+EMP-000043,Sales,executive,employee43@synthetic.example,B3
+EMP-000044,Operations,analyst,employee44@synthetic.example,B3
+EMP-000045,Sales,engineer,employee45@synthetic.example,B5
+EMP-000046,Support,executive,employee46@synthetic.example,B4
+EMP-000047,Operations,engineer,employee47@synthetic.example,B2
+EMP-000048,Support,executive,employee48@synthetic.example,B1
+EMP-000049,Operations,executive,employee49@synthetic.example,B2
+EMP-000050,Sales,manager,employee50@synthetic.example,B5
+EMP-000051,Sales,engineer,employee51@synthetic.example,B5
+EMP-000052,Finance,analyst,employee52@synthetic.example,B3
+EMP-000053,Finance,manager,employee53@synthetic.example,B2
+EMP-000054,Sales,executive,employee54@synthetic.example,B2
+EMP-000055,Support,executive,employee55@synthetic.example,B1
+EMP-000056,Finance,executive,employee56@synthetic.example,B3
+EMP-000057,Finance,manager,employee57@synthetic.example,B1
+EMP-000058,Sales,engineer,employee58@synthetic.example,B5
+EMP-000059,AI Platform,executive,employee59@synthetic.example,B5
+EMP-000060,Support,manager,employee60@synthetic.example,B1
+EMP-000061,Support,engineer,employee61@synthetic.example,B2
+EMP-000062,Operations,executive,employee62@synthetic.example,B5
+EMP-000063,Support,manager,employee63@synthetic.example,B3
+EMP-000064,Finance,executive,employee64@synthetic.example,B3
+EMP-000065,Support,engineer,employee65@synthetic.example,B5
+EMP-000066,Operations,engineer,employee66@synthetic.example,B2
+EMP-000067,Support,executive,employee67@synthetic.example,B2
+EMP-000068,Sales,engineer,employee68@synthetic.example,B3
+EMP-000069,AI Platform,executive,employee69@synthetic.example,B1
+EMP-000070,Operations,engineer,employee70@synthetic.example,B5
+EMP-000071,Support,executive,employee71@synthetic.example,B3
+EMP-000072,Support,executive,employee72@synthetic.example,B2
+EMP-000073,Support,engineer,employee73@synthetic.example,B3
+EMP-000074,AI Platform,analyst,employee74@synthetic.example,B5
+EMP-000075,Sales,analyst,employee75@synthetic.example,B5
+EMP-000076,Finance,engineer,employee76@synthetic.example,B4
+EMP-000077,AI Platform,engineer,employee77@synthetic.example,B2
+EMP-000078,Finance,executive,employee78@synthetic.example,B3
+EMP-000079,Operations,executive,employee79@synthetic.example,B2
+EMP-000080,Operations,analyst,employee80@synthetic.example,B3
+EMP-000081,Support,analyst,employee81@synthetic.example,B2
+EMP-000082,Finance,executive,employee82@synthetic.example,B5
+EMP-000083,Operations,analyst,employee83@synthetic.example,B1
+EMP-000084,AI Platform,analyst,employee84@synthetic.example,B3
+EMP-000085,Finance,engineer,employee85@synthetic.example,B2
+EMP-000086,Sales,manager,employee86@synthetic.example,B4
+EMP-000087,Operations,analyst,employee87@synthetic.example,B1
+EMP-000088,Sales,analyst,employee88@synthetic.example,B5
+EMP-000089,Support,executive,employee89@synthetic.example,B4
+EMP-000090,Sales,manager,employee90@synthetic.example,B1
+EMP-000091,AI Platform,engineer,employee91@synthetic.example,B2
+EMP-000092,AI Platform,engineer,employee92@synthetic.example,B4
+EMP-000093,Finance,manager,employee93@synthetic.example,B1
+EMP-000094,Operations,manager,employee94@synthetic.example,B3
+EMP-000095,Support,manager,employee95@synthetic.example,B1
+EMP-000096,Finance,manager,employee96@synthetic.example,B1
+EMP-000097,Sales,analyst,employee97@synthetic.example,B5
+EMP-000098,Operations,engineer,employee98@synthetic.example,B3
+EMP-000099,AI Platform,executive,employee99@synthetic.example,B4
+EMP-000100,Support,manager,employee100@synthetic.example,B3
+EMP-000101,Finance,engineer,employee101@synthetic.example,B3
+EMP-000102,Finance,executive,employee102@synthetic.example,B3
+EMP-000103,Sales,engineer,employee103@synthetic.example,B3
+EMP-000104,Operations,engineer,employee104@synthetic.example,B1
+EMP-000105,Support,manager,employee105@synthetic.example,B1
+EMP-000106,Sales,executive,employee106@synthetic.example,B2
+EMP-000107,Finance,engineer,employee107@synthetic.example,B3
+EMP-000108,Sales,engineer,employee108@synthetic.example,B4
+EMP-000109,Sales,analyst,employee109@synthetic.example,B4
+EMP-000110,Finance,manager,employee110@synthetic.example,B3
+EMP-000111,Operations,engineer,employee111@synthetic.example,B5
+EMP-000112,Support,manager,employee112@synthetic.example,B5
+EMP-000113,Finance,manager,employee113@synthetic.example,B1
+EMP-000114,Sales,executive,employee114@synthetic.example,B1
+EMP-000115,AI Platform,analyst,employee115@synthetic.example,B2
+EMP-000116,Support,executive,employee116@synthetic.example,B3
+EMP-000117,Operations,engineer,employee117@synthetic.example,B5
+EMP-000118,Operations,executive,employee118@synthetic.example,B3
+EMP-000119,Operations,engineer,employee119@synthetic.example,B4
+EMP-000120,Operations,executive,employee120@synthetic.example,B3
+EMP-000121,AI Platform,analyst,employee121@synthetic.example,B3
+EMP-000122,AI Platform,manager,employee122@synthetic.example,B1
+EMP-000123,AI Platform,engineer,employee123@synthetic.example,B5
+EMP-000124,AI Platform,engineer,employee124@synthetic.example,B2
+EMP-000125,Finance,executive,employee125@synthetic.example,B2
+EMP-000126,Operations,executive,employee126@synthetic.example,B5
+EMP-000127,Finance,engineer,employee127@synthetic.example,B1
+EMP-000128,Finance,executive,employee128@synthetic.example,B3
+EMP-000129,Support,engineer,employee129@synthetic.example,B3
+EMP-000130,Finance,engineer,employee130@synthetic.example,B5
+EMP-000131,Finance,analyst,employee131@synthetic.example,B1
+EMP-000132,Finance,manager,employee132@synthetic.example,B5
+EMP-000133,Sales,analyst,employee133@synthetic.example,B5
+EMP-000134,Finance,analyst,employee134@synthetic.example,B5
+EMP-000135,Operations,executive,employee135@synthetic.example,B1
+EMP-000136,AI Platform,analyst,employee136@synthetic.example,B4
+EMP-000137,Operations,manager,employee137@synthetic.example,B3
+EMP-000138,Sales,executive,employee138@synthetic.example,B2
+EMP-000139,AI Platform,engineer,employee139@synthetic.example,B3
+EMP-000140,Sales,engineer,employee140@synthetic.example,B2
+EMP-000141,Finance,analyst,employee141@synthetic.example,B2
+EMP-000142,AI Platform,executive,employee142@synthetic.example,B1
+EMP-000143,Operations,manager,employee143@synthetic.example,B5
+EMP-000144,Operations,executive,employee144@synthetic.example,B5
+EMP-000145,Finance,analyst,employee145@synthetic.example,B5
+EMP-000146,Sales,manager,employee146@synthetic.example,B4
+EMP-000147,Support,manager,employee147@synthetic.example,B3
+EMP-000148,AI Platform,manager,employee148@synthetic.example,B2
+EMP-000149,Operations,executive,employee149@synthetic.example,B1
+EMP-000150,Sales,engineer,employee150@synthetic.example,B2
+EMP-000151,Sales,executive,employee151@synthetic.example,B5
+EMP-000152,Support,engineer,employee152@synthetic.example,B3
+EMP-000153,Sales,executive,employee153@synthetic.example,B5
+EMP-000154,Finance,manager,employee154@synthetic.example,B4
+EMP-000155,AI Platform,engineer,employee155@synthetic.example,B3
+EMP-000156,Finance,executive,employee156@synthetic.example,B5
+EMP-000157,Operations,analyst,employee157@synthetic.example,B1
+EMP-000158,Operations,manager,employee158@synthetic.example,B5
+EMP-000159,Support,analyst,employee159@synthetic.example,B3
+EMP-000160,Finance,engineer,employee160@synthetic.example,B4
+EMP-000161,Support,manager,employee161@synthetic.example,B1
+EMP-000162,Finance,engineer,employee162@synthetic.example,B1
+EMP-000163,Sales,analyst,employee163@synthetic.example,B4
+EMP-000164,AI Platform,manager,employee164@synthetic.example,B5
+EMP-000165,AI Platform,manager,employee165@synthetic.example,B4
+EMP-000166,Sales,executive,employee166@synthetic.example,B3
+EMP-000167,Finance,manager,employee167@synthetic.example,B2
+EMP-000168,AI Platform,executive,employee168@synthetic.example,B4
+EMP-000169,AI Platform,analyst,employee169@synthetic.example,B4
+EMP-000170,Support,engineer,employee170@synthetic.example,B2
+EMP-000171,Support,analyst,employee171@synthetic.example,B1
+EMP-000172,Operations,manager,employee172@synthetic.example,B2
+EMP-000173,Finance,analyst,employee173@synthetic.example,B4
+EMP-000174,Finance,executive,employee174@synthetic.example,B3
+EMP-000175,Support,manager,employee175@synthetic.example,B1
+EMP-000176,AI Platform,engineer,employee176@synthetic.example,B4
+EMP-000177,AI Platform,analyst,employee177@synthetic.example,B2
+EMP-000178,Support,executive,employee178@synthetic.example,B4
+EMP-000179,Operations,manager,employee179@synthetic.example,B1
+EMP-000180,Operations,analyst,employee180@synthetic.example,B2
+EMP-000181,AI Platform,engineer,employee181@synthetic.example,B5
+EMP-000182,AI Platform,analyst,employee182@synthetic.example,B1
+EMP-000183,Finance,analyst,employee183@synthetic.example,B5
+EMP-000184,Sales,engineer,employee184@synthetic.example,B3
+EMP-000185,Sales,engineer,employee185@synthetic.example,B2
+EMP-000186,AI Platform,manager,employee186@synthetic.example,B4
+EMP-000187,Operations,engineer,employee187@synthetic.example,B1
+EMP-000188,AI Platform,analyst,employee188@synthetic.example,B3
+EMP-000189,Finance,engineer,employee189@synthetic.example,B2
+EMP-000190,Operations,executive,employee190@synthetic.example,B4
+EMP-000191,Sales,engineer,employee191@synthetic.example,B1
+EMP-000192,AI Platform,manager,employee192@synthetic.example,B3
+EMP-000193,Finance,manager,employee193@synthetic.example,B2
+EMP-000194,AI Platform,executive,employee194@synthetic.example,B3
+EMP-000195,Operations,engineer,employee195@synthetic.example,B3
+EMP-000196,Sales,executive,employee196@synthetic.example,B2
+EMP-000197,Operations,manager,employee197@synthetic.example,B2
+EMP-000198,Sales,manager,employee198@synthetic.example,B2
+EMP-000199,AI Platform,engineer,employee199@synthetic.example,B3
+EMP-000200,Support,analyst,employee200@synthetic.example,B5
+EMP-000201,Support,analyst,employee201@synthetic.example,B2
+EMP-000202,Operations,manager,employee202@synthetic.example,B4
+EMP-000203,AI Platform,manager,employee203@synthetic.example,B4
+EMP-000204,AI Platform,engineer,employee204@synthetic.example,B4
+EMP-000205,Sales,manager,employee205@synthetic.example,B1
+EMP-000206,AI Platform,engineer,employee206@synthetic.example,B2
+EMP-000207,Sales,engineer,employee207@synthetic.example,B4
+EMP-000208,Operations,engineer,employee208@synthetic.example,B3
+EMP-000209,Finance,executive,employee209@synthetic.example,B2
+EMP-000210,Finance,analyst,employee210@synthetic.example,B3
+EMP-000211,Operations,analyst,employee211@synthetic.example,B1
+EMP-000212,Operations,executive,employee212@synthetic.example,B3
+EMP-000213,AI Platform,manager,employee213@synthetic.example,B3
+EMP-000214,Support,manager,employee214@synthetic.example,B1
+EMP-000215,Sales,engineer,employee215@synthetic.example,B2
+EMP-000216,Support,analyst,employee216@synthetic.example,B5
+EMP-000217,Sales,analyst,employee217@synthetic.example,B2
+EMP-000218,Finance,analyst,employee218@synthetic.example,B2
+EMP-000219,AI Platform,engineer,employee219@synthetic.example,B4
+EMP-000220,Operations,manager,employee220@synthetic.example,B2
+EMP-000221,Sales,analyst,employee221@synthetic.example,B5
+EMP-000222,Support,engineer,employee222@synthetic.example,B5
+EMP-000223,Finance,engineer,employee223@synthetic.example,B1
+EMP-000224,AI Platform,manager,employee224@synthetic.example,B4
+EMP-000225,AI Platform,executive,employee225@synthetic.example,B3
+EMP-000226,Finance,executive,employee226@synthetic.example,B5
+EMP-000227,Operations,engineer,employee227@synthetic.example,B2
+EMP-000228,Sales,analyst,employee228@synthetic.example,B2
+EMP-000229,Finance,analyst,employee229@synthetic.example,B4
+EMP-000230,Operations,analyst,employee230@synthetic.example,B5
+EMP-000231,Sales,executive,employee231@synthetic.example,B3
+EMP-000232,AI Platform,analyst,employee232@synthetic.example,B4
+EMP-000233,Support,executive,employee233@synthetic.example,B1
+EMP-000234,Operations,engineer,employee234@synthetic.example,B2
+EMP-000235,Sales,engineer,employee235@synthetic.example,B2
+EMP-000236,Operations,engineer,employee236@synthetic.example,B5
+EMP-000237,Finance,engineer,employee237@synthetic.example,B3
+EMP-000238,AI Platform,analyst,employee238@synthetic.example,B1
+EMP-000239,Finance,engineer,employee239@synthetic.example,B1
+EMP-000240,Sales,analyst,employee240@synthetic.example,B3
+EMP-000241,AI Platform,engineer,employee241@synthetic.example,B5
+EMP-000242,Sales,analyst,employee242@synthetic.example,B4
+EMP-000243,Finance,manager,employee243@synthetic.example,B1
+EMP-000244,Support,analyst,employee244@synthetic.example,B4
+EMP-000245,Support,engineer,employee245@synthetic.example,B2
+EMP-000246,Finance,analyst,employee246@synthetic.example,B1
+EMP-000247,Sales,manager,employee247@synthetic.example,B1
+EMP-000248,Sales,engineer,employee248@synthetic.example,B1
+EMP-000249,Finance,engineer,employee249@synthetic.example,B4
+EMP-000250,AI Platform,executive,employee250@synthetic.example,B3
+EMP-000251,Sales,engineer,employee251@synthetic.example,B1
+EMP-000252,Sales,analyst,employee252@synthetic.example,B3
+EMP-000253,Sales,engineer,employee253@synthetic.example,B1
+EMP-000254,Support,engineer,employee254@synthetic.example,B2
+EMP-000255,Finance,manager,employee255@synthetic.example,B3
+EMP-000256,AI Platform,analyst,employee256@synthetic.example,B4
+EMP-000257,Operations,engineer,employee257@synthetic.example,B4
+EMP-000258,Sales,engineer,employee258@synthetic.example,B1
+EMP-000259,Support,manager,employee259@synthetic.example,B3
+EMP-000260,Sales,executive,employee260@synthetic.example,B5
+EMP-000261,Support,engineer,employee261@synthetic.example,B3
+EMP-000262,Finance,engineer,employee262@synthetic.example,B1
+EMP-000263,Sales,executive,employee263@synthetic.example,B3
+EMP-000264,AI Platform,analyst,employee264@synthetic.example,B1
+EMP-000265,Operations,engineer,employee265@synthetic.example,B5
+EMP-000266,AI Platform,executive,employee266@synthetic.example,B2
+EMP-000267,Operations,executive,employee267@synthetic.example,B3
+EMP-000268,Operations,manager,employee268@synthetic.example,B4
+EMP-000269,Finance,executive,employee269@synthetic.example,B4
+EMP-000270,Finance,executive,employee270@synthetic.example,B2
+EMP-000271,Sales,executive,employee271@synthetic.example,B3
+EMP-000272,Sales,executive,employee272@synthetic.example,B3
+EMP-000273,Finance,manager,employee273@synthetic.example,B1
+EMP-000274,Operations,executive,employee274@synthetic.example,B3
+EMP-000275,AI Platform,executive,employee275@synthetic.example,B2
+EMP-000276,AI Platform,manager,employee276@synthetic.example,B2
+EMP-000277,Operations,manager,employee277@synthetic.example,B1
+EMP-000278,Sales,manager,employee278@synthetic.example,B5
+EMP-000279,Support,manager,employee279@synthetic.example,B4
+EMP-000280,AI Platform,analyst,employee280@synthetic.example,B2
+EMP-000281,AI Platform,executive,employee281@synthetic.example,B2
+EMP-000282,Operations,analyst,employee282@synthetic.example,B5
+EMP-000283,Operations,executive,employee283@synthetic.example,B1
+EMP-000284,Operations,analyst,employee284@synthetic.example,B5
+EMP-000285,Sales,analyst,employee285@synthetic.example,B5
+EMP-000286,Support,executive,employee286@synthetic.example,B2
+EMP-000287,Support,executive,employee287@synthetic.example,B5
+EMP-000288,Sales,engineer,employee288@synthetic.example,B2
+EMP-000289,Support,manager,employee289@synthetic.example,B5
+EMP-000290,Operations,manager,employee290@synthetic.example,B5
+EMP-000291,Operations,engineer,employee291@synthetic.example,B4
+EMP-000292,Support,engineer,employee292@synthetic.example,B3
+EMP-000293,Support,analyst,employee293@synthetic.example,B2
+EMP-000294,Sales,engineer,employee294@synthetic.example,B1
+EMP-000295,Support,engineer,employee295@synthetic.example,B5
+EMP-000296,Operations,manager,employee296@synthetic.example,B3
+EMP-000297,Sales,analyst,employee297@synthetic.example,B4
+EMP-000298,Operations,analyst,employee298@synthetic.example,B1
+EMP-000299,AI Platform,engineer,employee299@synthetic.example,B4
+EMP-000300,AI Platform,executive,employee300@synthetic.example,B4
+EMP-000301,Support,analyst,employee301@synthetic.example,B1
+EMP-000302,Finance,engineer,employee302@synthetic.example,B1
+EMP-000303,Sales,manager,employee303@synthetic.example,B4
+EMP-000304,Support,executive,employee304@synthetic.example,B2
+EMP-000305,Operations,manager,employee305@synthetic.example,B3
+EMP-000306,Operations,manager,employee306@synthetic.example,B1
+EMP-000307,AI Platform,analyst,employee307@synthetic.example,B3
+EMP-000308,AI Platform,executive,employee308@synthetic.example,B3
+EMP-000309,Sales,manager,employee309@synthetic.example,B3
+EMP-000310,Sales,executive,employee310@synthetic.example,B1
+EMP-000311,Support,manager,employee311@synthetic.example,B4
+EMP-000312,AI Platform,analyst,employee312@synthetic.example,B1
+EMP-000313,AI Platform,engineer,employee313@synthetic.example,B3
+EMP-000314,Finance,executive,employee314@synthetic.example,B4
+EMP-000315,Sales,executive,employee315@synthetic.example,B5
+EMP-000316,Support,engineer,employee316@synthetic.example,B2
+EMP-000317,Support,executive,employee317@synthetic.example,B5
+EMP-000318,Sales,analyst,employee318@synthetic.example,B3
+EMP-000319,Support,manager,employee319@synthetic.example,B3
+EMP-000320,Operations,executive,employee320@synthetic.example,B4
+EMP-000321,AI Platform,executive,employee321@synthetic.example,B1
+EMP-000322,AI Platform,executive,employee322@synthetic.example,B5
+EMP-000323,Sales,manager,employee323@synthetic.example,B4
+EMP-000324,Operations,analyst,employee324@synthetic.example,B5
+EMP-000325,Operations,executive,employee325@synthetic.example,B4
+EMP-000326,AI Platform,executive,employee326@synthetic.example,B1
+EMP-000327,AI Platform,manager,employee327@synthetic.example,B1
+EMP-000328,Sales,analyst,employee328@synthetic.example,B5
+EMP-000329,AI Platform,executive,employee329@synthetic.example,B1
+EMP-000330,Support,analyst,employee330@synthetic.example,B5
+EMP-000331,Support,analyst,employee331@synthetic.example,B3
+EMP-000332,Support,engineer,employee332@synthetic.example,B2
+EMP-000333,AI Platform,engineer,employee333@synthetic.example,B5
+EMP-000334,Operations,executive,employee334@synthetic.example,B3
+EMP-000335,Finance,manager,employee335@synthetic.example,B2
+EMP-000336,Operations,analyst,employee336@synthetic.example,B1
+EMP-000337,Finance,manager,employee337@synthetic.example,B3
+EMP-000338,Support,analyst,employee338@synthetic.example,B4
+EMP-000339,Support,executive,employee339@synthetic.example,B4
+EMP-000340,Sales,analyst,employee340@synthetic.example,B4
+EMP-000341,Sales,engineer,employee341@synthetic.example,B1
+EMP-000342,Sales,manager,employee342@synthetic.example,B4
+EMP-000343,Sales,analyst,employee343@synthetic.example,B4
+EMP-000344,Support,executive,employee344@synthetic.example,B3
+EMP-000345,Sales,manager,employee345@synthetic.example,B2
+EMP-000346,Operations,manager,employee346@synthetic.example,B3
+EMP-000347,Operations,manager,employee347@synthetic.example,B3
+EMP-000348,Finance,engineer,employee348@synthetic.example,B3
+EMP-000349,Operations,manager,employee349@synthetic.example,B2
+EMP-000350,Sales,executive,employee350@synthetic.example,B5
+EMP-000351,Operations,executive,employee351@synthetic.example,B1
+EMP-000352,Operations,executive,employee352@synthetic.example,B4
+EMP-000353,AI Platform,manager,employee353@synthetic.example,B4
+EMP-000354,Support,analyst,employee354@synthetic.example,B2
+EMP-000355,Support,engineer,employee355@synthetic.example,B5
+EMP-000356,AI Platform,executive,employee356@synthetic.example,B5
+EMP-000357,Operations,manager,employee357@synthetic.example,B5
+EMP-000358,AI Platform,executive,employee358@synthetic.example,B3
+EMP-000359,Finance,manager,employee359@synthetic.example,B4
+EMP-000360,Operations,analyst,employee360@synthetic.example,B2
+EMP-000361,Support,manager,employee361@synthetic.example,B4
+EMP-000362,Finance,analyst,employee362@synthetic.example,B2
+EMP-000363,AI Platform,analyst,employee363@synthetic.example,B1
+EMP-000364,Sales,executive,employee364@synthetic.example,B2
+EMP-000365,Operations,analyst,employee365@synthetic.example,B4
+EMP-000366,Support,analyst,employee366@synthetic.example,B4
+EMP-000367,Operations,manager,employee367@synthetic.example,B2
+EMP-000368,Operations,analyst,employee368@synthetic.example,B2
+EMP-000369,AI Platform,executive,employee369@synthetic.example,B4
+EMP-000370,AI Platform,manager,employee370@synthetic.example,B2
+EMP-000371,Support,executive,employee371@synthetic.example,B2
+EMP-000372,AI Platform,engineer,employee372@synthetic.example,B4
+EMP-000373,Operations,manager,employee373@synthetic.example,B3
+EMP-000374,Support,analyst,employee374@synthetic.example,B3
+EMP-000375,Sales,manager,employee375@synthetic.example,B1
+EMP-000376,Finance,executive,employee376@synthetic.example,B1
+EMP-000377,Support,engineer,employee377@synthetic.example,B1
+EMP-000378,Operations,manager,employee378@synthetic.example,B5
+EMP-000379,AI Platform,executive,employee379@synthetic.example,B3
+EMP-000380,Finance,analyst,employee380@synthetic.example,B3
+EMP-000381,Operations,executive,employee381@synthetic.example,B3
+EMP-000382,AI Platform,engineer,employee382@synthetic.example,B1
+EMP-000383,Sales,manager,employee383@synthetic.example,B3
+EMP-000384,Sales,analyst,employee384@synthetic.example,B3
+EMP-000385,Finance,analyst,employee385@synthetic.example,B5
+EMP-000386,Support,executive,employee386@synthetic.example,B2
+EMP-000387,Support,manager,employee387@synthetic.example,B1
+EMP-000388,Operations,analyst,employee388@synthetic.example,B5
+EMP-000389,Finance,analyst,employee389@synthetic.example,B3
+EMP-000390,Operations,engineer,employee390@synthetic.example,B2
+EMP-000391,Operations,executive,employee391@synthetic.example,B2
+EMP-000392,AI Platform,manager,employee392@synthetic.example,B1
+EMP-000393,AI Platform,analyst,employee393@synthetic.example,B5
+EMP-000394,Sales,executive,employee394@synthetic.example,B4
+EMP-000395,AI Platform,executive,employee395@synthetic.example,B3
+EMP-000396,Operations,analyst,employee396@synthetic.example,B2
+EMP-000397,Operations,analyst,employee397@synthetic.example,B1
+EMP-000398,Operations,executive,employee398@synthetic.example,B3
+EMP-000399,Support,engineer,employee399@synthetic.example,B2
+EMP-000400,Support,executive,employee400@synthetic.example,B4
+EMP-000401,AI Platform,executive,employee401@synthetic.example,B5
+EMP-000402,AI Platform,manager,employee402@synthetic.example,B2
+EMP-000403,Finance,executive,employee403@synthetic.example,B4
+EMP-000404,Support,engineer,employee404@synthetic.example,B2
+EMP-000405,Operations,executive,employee405@synthetic.example,B1
+EMP-000406,Operations,engineer,employee406@synthetic.example,B2
+EMP-000407,Support,analyst,employee407@synthetic.example,B2
+EMP-000408,Finance,analyst,employee408@synthetic.example,B2
+EMP-000409,AI Platform,manager,employee409@synthetic.example,B1
+EMP-000410,Operations,analyst,employee410@synthetic.example,B2
+EMP-000411,Finance,executive,employee411@synthetic.example,B1
+EMP-000412,AI Platform,engineer,employee412@synthetic.example,B2
+EMP-000413,Sales,engineer,employee413@synthetic.example,B4
+EMP-000414,AI Platform,executive,employee414@synthetic.example,B1
+EMP-000415,Support,engineer,employee415@synthetic.example,B1
+EMP-000416,Support,executive,employee416@synthetic.example,B4
+EMP-000417,AI Platform,engineer,employee417@synthetic.example,B4
+EMP-000418,AI Platform,analyst,employee418@synthetic.example,B2
+EMP-000419,Finance,analyst,employee419@synthetic.example,B2
+EMP-000420,Operations,analyst,employee420@synthetic.example,B1
+EMP-000421,AI Platform,executive,employee421@synthetic.example,B5
+EMP-000422,Operations,analyst,employee422@synthetic.example,B4
+EMP-000423,Finance,manager,employee423@synthetic.example,B4
+EMP-000424,Finance,executive,employee424@synthetic.example,B5
+EMP-000425,Sales,analyst,employee425@synthetic.example,B5
+EMP-000426,Operations,manager,employee426@synthetic.example,B3
+EMP-000427,Sales,engineer,employee427@synthetic.example,B1
+EMP-000428,Support,executive,employee428@synthetic.example,B2
+EMP-000429,Finance,engineer,employee429@synthetic.example,B3
+EMP-000430,Finance,manager,employee430@synthetic.example,B5
+EMP-000431,Finance,executive,employee431@synthetic.example,B3
+EMP-000432,Support,manager,employee432@synthetic.example,B4
+EMP-000433,Operations,manager,employee433@synthetic.example,B4
+EMP-000434,Finance,analyst,employee434@synthetic.example,B4
+EMP-000435,Support,engineer,employee435@synthetic.example,B5
+EMP-000436,Finance,manager,employee436@synthetic.example,B5
+EMP-000437,AI Platform,analyst,employee437@synthetic.example,B3
+EMP-000438,Support,engineer,employee438@synthetic.example,B4
+EMP-000439,Support,analyst,employee439@synthetic.example,B5
+EMP-000440,Sales,analyst,employee440@synthetic.example,B4
+EMP-000441,Sales,analyst,employee441@synthetic.example,B5
+EMP-000442,Support,analyst,employee442@synthetic.example,B5
+EMP-000443,Finance,analyst,employee443@synthetic.example,B3
+EMP-000444,Support,engineer,employee444@synthetic.example,B3
+EMP-000445,Sales,executive,employee445@synthetic.example,B5
+EMP-000446,AI Platform,analyst,employee446@synthetic.example,B3
+EMP-000447,Support,executive,employee447@synthetic.example,B2
+EMP-000448,Operations,manager,employee448@synthetic.example,B3
+EMP-000449,Sales,analyst,employee449@synthetic.example,B2
+EMP-000450,AI Platform,executive,employee450@synthetic.example,B3
+EMP-000451,Support,manager,employee451@synthetic.example,B3
+EMP-000452,AI Platform,manager,employee452@synthetic.example,B3
+EMP-000453,Support,manager,employee453@synthetic.example,B1
+EMP-000454,Support,engineer,employee454@synthetic.example,B1
+EMP-000455,Operations,engineer,employee455@synthetic.example,B5
+EMP-000456,Finance,executive,employee456@synthetic.example,B5
+EMP-000457,Operations,executive,employee457@synthetic.example,B3
+EMP-000458,Operations,manager,employee458@synthetic.example,B5
+EMP-000459,Support,analyst,employee459@synthetic.example,B3
+EMP-000460,Support,engineer,employee460@synthetic.example,B5
+EMP-000461,Support,manager,employee461@synthetic.example,B2
+EMP-000462,Finance,engineer,employee462@synthetic.example,B3
+EMP-000463,Sales,engineer,employee463@synthetic.example,B2
+EMP-000464,Support,analyst,employee464@synthetic.example,B5
+EMP-000465,Finance,manager,employee465@synthetic.example,B3
+EMP-000466,AI Platform,manager,employee466@synthetic.example,B4
+EMP-000467,AI Platform,executive,employee467@synthetic.example,B5
+EMP-000468,AI Platform,executive,employee468@synthetic.example,B2
+EMP-000469,Finance,analyst,employee469@synthetic.example,B5
+EMP-000470,AI Platform,analyst,employee470@synthetic.example,B1
+EMP-000471,AI Platform,executive,employee471@synthetic.example,B5
+EMP-000472,Sales,executive,employee472@synthetic.example,B3
+EMP-000473,Finance,executive,employee473@synthetic.example,B5
+EMP-000474,AI Platform,manager,employee474@synthetic.example,B4
+EMP-000475,Operations,analyst,employee475@synthetic.example,B5
+EMP-000476,Operations,manager,employee476@synthetic.example,B1
+EMP-000477,Sales,analyst,employee477@synthetic.example,B5
+EMP-000478,Finance,manager,employee478@synthetic.example,B1
+EMP-000479,Operations,analyst,employee479@synthetic.example,B1
+EMP-000480,Support,engineer,employee480@synthetic.example,B1
+EMP-000481,Support,analyst,employee481@synthetic.example,B2
+EMP-000482,Finance,engineer,employee482@synthetic.example,B3
+EMP-000483,Finance,engineer,employee483@synthetic.example,B5
+EMP-000484,Sales,executive,employee484@synthetic.example,B2
+EMP-000485,Operations,engineer,employee485@synthetic.example,B5
+EMP-000486,Operations,engineer,employee486@synthetic.example,B5
+EMP-000487,Finance,analyst,employee487@synthetic.example,B1
+EMP-000488,AI Platform,analyst,employee488@synthetic.example,B2
+EMP-000489,AI Platform,manager,employee489@synthetic.example,B5
+EMP-000490,AI Platform,manager,employee490@synthetic.example,B5
+EMP-000491,Sales,engineer,employee491@synthetic.example,B2
+EMP-000492,Operations,engineer,employee492@synthetic.example,B5
+EMP-000493,Sales,analyst,employee493@synthetic.example,B5
+EMP-000494,Sales,manager,employee494@synthetic.example,B2
+EMP-000495,Sales,executive,employee495@synthetic.example,B1
+EMP-000496,Finance,analyst,employee496@synthetic.example,B4
+EMP-000497,Sales,analyst,employee497@synthetic.example,B1
+EMP-000498,Operations,engineer,employee498@synthetic.example,B5
+EMP-000499,Finance,engineer,employee499@synthetic.example,B4
+EMP-000500,Finance,analyst,employee500@synthetic.example,B3

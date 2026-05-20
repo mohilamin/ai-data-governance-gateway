@@ -1,0 +1,6 @@
+{
+  "classified_pii_or_employee_columns": 7,
+  "requests_with_denied_sensitive_columns": 4,
+  "requests_with_masked_sensitive_columns": 5,
+  "pii_exposure_prevented": 9
+}

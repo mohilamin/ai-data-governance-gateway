@@ -1,0 +1,13 @@
+request_id,user_role,requested_dataset,requested_column_count,decision,least_privilege_score
+REQ-0001,executive,metrics_catalog,2,allow,98
+REQ-0002,support_manager,customers,4,allow_with_masking,80
+REQ-0003,sales_ops,customers,4,deny,5
+REQ-0004,finance_analyst,payments,3,deny,42
+REQ-0005,ai_platform_engineer,customers,4,deny,0
+REQ-0006,executive,metrics_catalog,2,allow,73
+REQ-0007,finance_analyst,invoices,3,deny,47
+REQ-0008,support_manager,support_tickets,3,require_approval,74
+REQ-0009,finance_analyst,employees,3,deny,49
+REQ-0010,support_manager,support_tickets,3,allow,97
+REQ-0011,sales_ops,payments,3,deny,57
+REQ-0012,executive,metrics_catalog,3,warn,62

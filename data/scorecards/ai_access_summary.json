@@ -1,0 +1,7 @@
+{
+  "total_requests": 12,
+  "allowed_requests": 4,
+  "blocked_or_review_requests": 8,
+  "average_risk_score": 40.25,
+  "critical_risk_requests": 2
+}

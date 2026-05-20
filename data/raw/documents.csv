@@ -1,0 +1,1001 @@
+document_id,document_type,department,confidentiality_level,document_text
+DOC-000001,procedure,Operations,confidential,Synthetic document text 1 for governance demo.
+DOC-000002,policy,Operations,restricted,Synthetic document text 2 for governance demo.
+DOC-000003,contract,Sales,confidential,Synthetic document text 3 for governance demo.
+DOC-000004,metric_definition,AI Platform,internal,Synthetic document text 4 for governance demo.
+DOC-000005,procedure,AI Platform,confidential,Synthetic document text 5 for governance demo.
+DOC-000006,metric_definition,Finance,confidential,Synthetic document text 6 for governance demo.
+DOC-000007,contract,Sales,restricted,Synthetic document text 7 for governance demo.
+DOC-000008,procedure,Support,internal,Synthetic document text 8 for governance demo.
+DOC-000009,metric_definition,Sales,confidential,Synthetic document text 9 for governance demo.
+DOC-000010,policy,Operations,restricted,Synthetic document text 10 for governance demo.
+DOC-000011,metric_definition,Operations,internal,Synthetic document text 11 for governance demo.
+DOC-000012,procedure,Operations,confidential,Synthetic document text 12 for governance demo.
+DOC-000013,policy,AI Platform,confidential,Synthetic document text 13 for governance demo.
+DOC-000014,metric_definition,Sales,internal,Synthetic document text 14 for governance demo.
+DOC-000015,procedure,Support,restricted,Synthetic document text 15 for governance demo.
+DOC-000016,policy,Operations,restricted,Synthetic document text 16 for governance demo.
+DOC-000017,contract,Operations,confidential,Synthetic document text 17 for governance demo.
+DOC-000018,contract,Sales,confidential,Synthetic document text 18 for governance demo.
+DOC-000019,contract,AI Platform,confidential,Synthetic document text 19 for governance demo.
+DOC-000020,contract,Operations,internal,Synthetic document text 20 for governance demo.
+DOC-000021,policy,Finance,internal,Synthetic document text 21 for governance demo.
+DOC-000022,procedure,AI Platform,internal,Synthetic document text 22 for governance demo.
+DOC-000023,policy,Operations,internal,Synthetic document text 23 for governance demo.
+DOC-000024,policy,Finance,restricted,Synthetic document text 24 for governance demo.
+DOC-000025,contract,Finance,internal,Synthetic document text 25 for governance demo.
+DOC-000026,contract,Finance,confidential,Synthetic document text 26 for governance demo.
+DOC-000027,contract,Finance,restricted,Synthetic document text 27 for governance demo.
+DOC-000028,procedure,Sales,internal,Synthetic document text 28 for governance demo.
+DOC-000029,policy,Operations,internal,Synthetic document text 29 for governance demo.
+DOC-000030,contract,Sales,confidential,Synthetic document text 30 for governance demo.
+DOC-000031,metric_definition,Operations,internal,Synthetic document text 31 for governance demo.
+DOC-000032,policy,Sales,confidential,Synthetic document text 32 for governance demo.
+DOC-000033,procedure,Sales,restricted,Synthetic document text 33 for governance demo.
+DOC-000034,procedure,Finance,confidential,Synthetic document text 34 for governance demo.
+DOC-000035,metric_definition,Sales,confidential,Synthetic document text 35 for governance demo.
+DOC-000036,contract,AI Platform,internal,Synthetic document text 36 for governance demo.
+DOC-000037,contract,Sales,internal,Synthetic document text 37 for governance demo.
+DOC-000038,policy,AI Platform,confidential,Synthetic document text 38 for governance demo.
+DOC-000039,policy,Support,internal,Synthetic document text 39 for governance demo.
+DOC-000040,contract,AI Platform,internal,Synthetic document text 40 for governance demo.
+DOC-000041,procedure,Support,restricted,Synthetic document text 41 for governance demo.
+DOC-000042,contract,Finance,internal,Synthetic document text 42 for governance demo.
+DOC-000043,policy,Finance,restricted,Synthetic document text 43 for governance demo.
+DOC-000044,metric_definition,Operations,restricted,Synthetic document text 44 for governance demo.
+DOC-000045,contract,Support,internal,Synthetic document text 45 for governance demo.
+DOC-000046,metric_definition,Operations,confidential,Synthetic document text 46 for governance demo.
+DOC-000047,procedure,Operations,internal,Synthetic document text 47 for governance demo.
+DOC-000048,contract,Support,restricted,Synthetic document text 48 for governance demo.
+DOC-000049,contract,Support,restricted,Synthetic document text 49 for governance demo.
+DOC-000050,metric_definition,AI Platform,internal,Synthetic document text 50 for governance demo.
+DOC-000051,procedure,AI Platform,internal,Synthetic document text 51 for governance demo.
+DOC-000052,procedure,Sales,confidential,Synthetic document text 52 for governance demo.
+DOC-000053,procedure,AI Platform,restricted,Synthetic document text 53 for governance demo.
+DOC-000054,contract,Support,internal,Synthetic document text 54 for governance demo.
+DOC-000055,policy,AI Platform,internal,Synthetic document text 55 for governance demo.
+DOC-000056,procedure,Operations,restricted,Synthetic document text 56 for governance demo.
+DOC-000057,contract,Support,internal,Synthetic document text 57 for governance demo.
+DOC-000058,metric_definition,AI Platform,internal,Synthetic document text 58 for governance demo.
+DOC-000059,contract,Finance,confidential,Synthetic document text 59 for governance demo.
+DOC-000060,contract,Finance,internal,Synthetic document text 60 for governance demo.
+DOC-000061,contract,Operations,confidential,Synthetic document text 61 for governance demo.
+DOC-000062,procedure,Support,confidential,Synthetic document text 62 for governance demo.
+DOC-000063,policy,Finance,restricted,Synthetic document text 63 for governance demo.
+DOC-000064,procedure,Support,internal,Synthetic document text 64 for governance demo.
+DOC-000065,contract,Operations,confidential,Synthetic document text 65 for governance demo.
+DOC-000066,metric_definition,Sales,confidential,Synthetic document text 66 for governance demo.
+DOC-000067,metric_definition,Sales,internal,Synthetic document text 67 for governance demo.
+DOC-000068,contract,Sales,restricted,Synthetic document text 68 for governance demo.
+DOC-000069,policy,Support,confidential,Synthetic document text 69 for governance demo.
+DOC-000070,contract,Sales,internal,Synthetic document text 70 for governance demo.
+DOC-000071,policy,Sales,confidential,Synthetic document text 71 for governance demo.
+DOC-000072,contract,Finance,internal,Synthetic document text 72 for governance demo.
+DOC-000073,procedure,Operations,confidential,Synthetic document text 73 for governance demo.
+DOC-000074,policy,Operations,internal,Synthetic document text 74 for governance demo.
+DOC-000075,metric_definition,Support,confidential,Synthetic document text 75 for governance demo.
+DOC-000076,contract,Operations,internal,Synthetic document text 76 for governance demo.
+DOC-000077,metric_definition,Support,internal,Synthetic document text 77 for governance demo.
+DOC-000078,policy,Operations,internal,Synthetic document text 78 for governance demo.
+DOC-000079,contract,Operations,internal,Synthetic document text 79 for governance demo.
+DOC-000080,procedure,AI Platform,confidential,Synthetic document text 80 for governance demo.
+DOC-000081,policy,Sales,internal,Synthetic document text 81 for governance demo.
+DOC-000082,contract,AI Platform,internal,Synthetic document text 82 for governance demo.
+DOC-000083,metric_definition,Sales,confidential,Synthetic document text 83 for governance demo.
+DOC-000084,policy,Sales,internal,Synthetic document text 84 for governance demo.
+DOC-000085,policy,Operations,internal,Synthetic document text 85 for governance demo.
+DOC-000086,procedure,AI Platform,confidential,Synthetic document text 86 for governance demo.
+DOC-000087,procedure,Finance,internal,Synthetic document text 87 for governance demo.
+DOC-000088,metric_definition,Operations,internal,Synthetic document text 88 for governance demo.
+DOC-000089,contract,Sales,restricted,Synthetic document text 89 for governance demo.
+DOC-000090,policy,Finance,restricted,Synthetic document text 90 for governance demo.
+DOC-000091,procedure,Support,internal,Synthetic document text 91 for governance demo.
+DOC-000092,procedure,Sales,internal,Synthetic document text 92 for governance demo.
+DOC-000093,procedure,Finance,restricted,Synthetic document text 93 for governance demo.
+DOC-000094,metric_definition,AI Platform,internal,Synthetic document text 94 for governance demo.
+DOC-000095,policy,Finance,internal,Synthetic document text 95 for governance demo.
+DOC-000096,metric_definition,Support,internal,Synthetic document text 96 for governance demo.
+DOC-000097,metric_definition,Operations,internal,Synthetic document text 97 for governance demo.
+DOC-000098,metric_definition,AI Platform,internal,Synthetic document text 98 for governance demo.
+DOC-000099,contract,Operations,internal,Synthetic document text 99 for governance demo.
+DOC-000100,contract,Operations,confidential,Synthetic document text 100 for governance demo.
+DOC-000101,procedure,Finance,internal,Synthetic document text 101 for governance demo.
+DOC-000102,contract,AI Platform,internal,Synthetic document text 102 for governance demo.
+DOC-000103,procedure,AI Platform,internal,Synthetic document text 103 for governance demo.
+DOC-000104,metric_definition,AI Platform,restricted,Synthetic document text 104 for governance demo.
+DOC-000105,contract,Operations,confidential,Synthetic document text 105 for governance demo.
+DOC-000106,contract,Operations,restricted,Synthetic document text 106 for governance demo.
+DOC-000107,policy,Finance,internal,Synthetic document text 107 for governance demo.
+DOC-000108,policy,Operations,internal,Synthetic document text 108 for governance demo.
+DOC-000109,policy,Sales,restricted,Synthetic document text 109 for governance demo.
+DOC-000110,contract,Sales,restricted,Synthetic document text 110 for governance demo.
+DOC-000111,contract,Operations,confidential,Synthetic document text 111 for governance demo.
+DOC-000112,policy,Support,internal,Synthetic document text 112 for governance demo.
+DOC-000113,metric_definition,Operations,internal,Synthetic document text 113 for governance demo.
+DOC-000114,metric_definition,Operations,internal,Synthetic document text 114 for governance demo.
+DOC-000115,policy,Sales,restricted,Synthetic document text 115 for governance demo.
+DOC-000116,metric_definition,Sales,internal,Synthetic document text 116 for governance demo.
+DOC-000117,metric_definition,AI Platform,internal,Synthetic document text 117 for governance demo.
+DOC-000118,metric_definition,Sales,restricted,Synthetic document text 118 for governance demo.
+DOC-000119,metric_definition,AI Platform,restricted,Synthetic document text 119 for governance demo.
+DOC-000120,contract,Support,internal,Synthetic document text 120 for governance demo.
+DOC-000121,metric_definition,Operations,internal,Synthetic document text 121 for governance demo.
+DOC-000122,contract,Finance,internal,Synthetic document text 122 for governance demo.
+DOC-000123,procedure,AI Platform,internal,Synthetic document text 123 for governance demo.
+DOC-000124,procedure,Finance,internal,Synthetic document text 124 for governance demo.
+DOC-000125,contract,AI Platform,internal,Synthetic document text 125 for governance demo.
+DOC-000126,procedure,Operations,internal,Synthetic document text 126 for governance demo.
+DOC-000127,policy,Support,internal,Synthetic document text 127 for governance demo.
+DOC-000128,metric_definition,Operations,internal,Synthetic document text 128 for governance demo.
+DOC-000129,metric_definition,Support,internal,Synthetic document text 129 for governance demo.
+DOC-000130,procedure,Sales,internal,Synthetic document text 130 for governance demo.
+DOC-000131,contract,Finance,internal,Synthetic document text 131 for governance demo.
+DOC-000132,procedure,Sales,internal,Synthetic document text 132 for governance demo.
+DOC-000133,metric_definition,AI Platform,restricted,Synthetic document text 133 for governance demo.
+DOC-000134,procedure,AI Platform,confidential,Synthetic document text 134 for governance demo.
+DOC-000135,contract,Finance,restricted,Synthetic document text 135 for governance demo.
+DOC-000136,policy,AI Platform,internal,Synthetic document text 136 for governance demo.
+DOC-000137,policy,Support,restricted,Synthetic document text 137 for governance demo.
+DOC-000138,contract,Sales,restricted,Synthetic document text 138 for governance demo.
+DOC-000139,metric_definition,Support,internal,Synthetic document text 139 for governance demo.
+DOC-000140,procedure,Finance,internal,Synthetic document text 140 for governance demo.
+DOC-000141,contract,Finance,internal,Synthetic document text 141 for governance demo.
+DOC-000142,procedure,Sales,confidential,Synthetic document text 142 for governance demo.
+DOC-000143,contract,AI Platform,internal,Synthetic document text 143 for governance demo.
+DOC-000144,policy,Sales,restricted,Synthetic document text 144 for governance demo.
+DOC-000145,procedure,Support,restricted,Synthetic document text 145 for governance demo.
+DOC-000146,contract,Operations,internal,Synthetic document text 146 for governance demo.
+DOC-000147,procedure,Operations,internal,Synthetic document text 147 for governance demo.
+DOC-000148,contract,Support,internal,Synthetic document text 148 for governance demo.
+DOC-000149,policy,Operations,internal,Synthetic document text 149 for governance demo.
+DOC-000150,metric_definition,AI Platform,internal,Synthetic document text 150 for governance demo.
+DOC-000151,policy,Finance,confidential,Synthetic document text 151 for governance demo.
+DOC-000152,metric_definition,AI Platform,internal,Synthetic document text 152 for governance demo.
+DOC-000153,policy,Support,internal,Synthetic document text 153 for governance demo.
+DOC-000154,policy,Support,internal,Synthetic document text 154 for governance demo.
+DOC-000155,policy,Finance,confidential,Synthetic document text 155 for governance demo.
+DOC-000156,contract,Sales,internal,Synthetic document text 156 for governance demo.
+DOC-000157,metric_definition,Finance,confidential,Synthetic document text 157 for governance demo.
+DOC-000158,contract,Sales,internal,Synthetic document text 158 for governance demo.
+DOC-000159,contract,Support,restricted,Synthetic document text 159 for governance demo.
+DOC-000160,procedure,Support,internal,Synthetic document text 160 for governance demo.
+DOC-000161,metric_definition,AI Platform,confidential,Synthetic document text 161 for governance demo.
+DOC-000162,procedure,Sales,internal,Synthetic document text 162 for governance demo.
+DOC-000163,contract,Operations,internal,Synthetic document text 163 for governance demo.
+DOC-000164,metric_definition,Finance,confidential,Synthetic document text 164 for governance demo.
+DOC-000165,metric_definition,Support,restricted,Synthetic document text 165 for governance demo.
+DOC-000166,policy,Operations,restricted,Synthetic document text 166 for governance demo.
+DOC-000167,policy,Support,confidential,Synthetic document text 167 for governance demo.
+DOC-000168,contract,Finance,confidential,Synthetic document text 168 for governance demo.
+DOC-000169,policy,Sales,internal,Synthetic document text 169 for governance demo.
+DOC-000170,contract,Operations,internal,Synthetic document text 170 for governance demo.
+DOC-000171,procedure,Operations,internal,Synthetic document text 171 for governance demo.
+DOC-000172,contract,Operations,confidential,Synthetic document text 172 for governance demo.
+DOC-000173,metric_definition,Finance,confidential,Synthetic document text 173 for governance demo.
+DOC-000174,metric_definition,Finance,confidential,Synthetic document text 174 for governance demo.
+DOC-000175,policy,Support,restricted,Synthetic document text 175 for governance demo.
+DOC-000176,procedure,Support,restricted,Synthetic document text 176 for governance demo.
+DOC-000177,contract,AI Platform,restricted,Synthetic document text 177 for governance demo.
+DOC-000178,contract,Operations,internal,Synthetic document text 178 for governance demo.
+DOC-000179,metric_definition,Sales,internal,Synthetic document text 179 for governance demo.
+DOC-000180,contract,Finance,confidential,Synthetic document text 180 for governance demo.
+DOC-000181,contract,Support,confidential,Synthetic document text 181 for governance demo.
+DOC-000182,procedure,Finance,internal,Synthetic document text 182 for governance demo.
+DOC-000183,procedure,Finance,confidential,Synthetic document text 183 for governance demo.
+DOC-000184,metric_definition,Finance,confidential,Synthetic document text 184 for governance demo.
+DOC-000185,metric_definition,Support,internal,Synthetic document text 185 for governance demo.
+DOC-000186,policy,Operations,restricted,Synthetic document text 186 for governance demo.
+DOC-000187,procedure,AI Platform,confidential,Synthetic document text 187 for governance demo.
+DOC-000188,policy,Support,confidential,Synthetic document text 188 for governance demo.
+DOC-000189,contract,Sales,internal,Synthetic document text 189 for governance demo.
+DOC-000190,procedure,Support,internal,Synthetic document text 190 for governance demo.
+DOC-000191,contract,AI Platform,restricted,Synthetic document text 191 for governance demo.
+DOC-000192,metric_definition,Support,internal,Synthetic document text 192 for governance demo.
+DOC-000193,procedure,Sales,internal,Synthetic document text 193 for governance demo.
+DOC-000194,metric_definition,Support,internal,Synthetic document text 194 for governance demo.
+DOC-000195,contract,Operations,confidential,Synthetic document text 195 for governance demo.
+DOC-000196,metric_definition,Finance,confidential,Synthetic document text 196 for governance demo.
+DOC-000197,metric_definition,Operations,internal,Synthetic document text 197 for governance demo.
+DOC-000198,policy,Sales,confidential,Synthetic document text 198 for governance demo.
+DOC-000199,metric_definition,Operations,confidential,Synthetic document text 199 for governance demo.
+DOC-000200,metric_definition,Support,internal,Synthetic document text 200 for governance demo.
+DOC-000201,contract,AI Platform,internal,Synthetic document text 201 for governance demo.
+DOC-000202,procedure,Sales,internal,Synthetic document text 202 for governance demo.
+DOC-000203,policy,Sales,restricted,Synthetic document text 203 for governance demo.
+DOC-000204,policy,Sales,internal,Synthetic document text 204 for governance demo.
+DOC-000205,contract,Finance,confidential,Synthetic document text 205 for governance demo.
+DOC-000206,contract,Sales,internal,Synthetic document text 206 for governance demo.
+DOC-000207,procedure,Operations,restricted,Synthetic document text 207 for governance demo.
+DOC-000208,policy,Sales,confidential,Synthetic document text 208 for governance demo.
+DOC-000209,contract,Sales,restricted,Synthetic document text 209 for governance demo.
+DOC-000210,contract,AI Platform,confidential,Synthetic document text 210 for governance demo.
+DOC-000211,procedure,Support,internal,Synthetic document text 211 for governance demo.
+DOC-000212,policy,Operations,internal,Synthetic document text 212 for governance demo.
+DOC-000213,contract,Sales,internal,Synthetic document text 213 for governance demo.
+DOC-000214,policy,Sales,restricted,Synthetic document text 214 for governance demo.
+DOC-000215,metric_definition,AI Platform,restricted,Synthetic document text 215 for governance demo.
+DOC-000216,policy,Operations,internal,Synthetic document text 216 for governance demo.
+DOC-000217,procedure,Support,internal,Synthetic document text 217 for governance demo.
+DOC-000218,procedure,AI Platform,confidential,Synthetic document text 218 for governance demo.
+DOC-000219,procedure,Operations,internal,Synthetic document text 219 for governance demo.
+DOC-000220,procedure,Operations,confidential,Synthetic document text 220 for governance demo.
+DOC-000221,contract,AI Platform,internal,Synthetic document text 221 for governance demo.
+DOC-000222,metric_definition,Support,restricted,Synthetic document text 222 for governance demo.
+DOC-000223,policy,AI Platform,internal,Synthetic document text 223 for governance demo.
+DOC-000224,procedure,Finance,internal,Synthetic document text 224 for governance demo.
+DOC-000225,policy,Sales,internal,Synthetic document text 225 for governance demo.
+DOC-000226,contract,Support,confidential,Synthetic document text 226 for governance demo.
+DOC-000227,metric_definition,Support,internal,Synthetic document text 227 for governance demo.
+DOC-000228,contract,Sales,internal,Synthetic document text 228 for governance demo.
+DOC-000229,contract,AI Platform,internal,Synthetic document text 229 for governance demo.
+DOC-000230,metric_definition,Support,confidential,Synthetic document text 230 for governance demo.
+DOC-000231,contract,Finance,confidential,Synthetic document text 231 for governance demo.
+DOC-000232,policy,Sales,internal,Synthetic document text 232 for governance demo.
+DOC-000233,procedure,Operations,confidential,Synthetic document text 233 for governance demo.
+DOC-000234,procedure,Support,confidential,Synthetic document text 234 for governance demo.
+DOC-000235,metric_definition,AI Platform,internal,Synthetic document text 235 for governance demo.
+DOC-000236,contract,AI Platform,internal,Synthetic document text 236 for governance demo.
+DOC-000237,metric_definition,Finance,internal,Synthetic document text 237 for governance demo.
+DOC-000238,metric_definition,AI Platform,restricted,Synthetic document text 238 for governance demo.
+DOC-000239,policy,Support,confidential,Synthetic document text 239 for governance demo.
+DOC-000240,procedure,AI Platform,internal,Synthetic document text 240 for governance demo.
+DOC-000241,metric_definition,Finance,internal,Synthetic document text 241 for governance demo.
+DOC-000242,metric_definition,Support,confidential,Synthetic document text 242 for governance demo.
+DOC-000243,contract,AI Platform,confidential,Synthetic document text 243 for governance demo.
+DOC-000244,contract,Sales,confidential,Synthetic document text 244 for governance demo.
+DOC-000245,contract,Sales,confidential,Synthetic document text 245 for governance demo.
+DOC-000246,policy,Sales,internal,Synthetic document text 246 for governance demo.
+DOC-000247,metric_definition,Sales,internal,Synthetic document text 247 for governance demo.
+DOC-000248,procedure,Finance,confidential,Synthetic document text 248 for governance demo.
+DOC-000249,procedure,Support,internal,Synthetic document text 249 for governance demo.
+DOC-000250,contract,Finance,confidential,Synthetic document text 250 for governance demo.
+DOC-000251,policy,Support,confidential,Synthetic document text 251 for governance demo.
+DOC-000252,contract,Sales,internal,Synthetic document text 252 for governance demo.
+DOC-000253,policy,Operations,internal,Synthetic document text 253 for governance demo.
+DOC-000254,metric_definition,Sales,internal,Synthetic document text 254 for governance demo.
+DOC-000255,metric_definition,Finance,internal,Synthetic document text 255 for governance demo.
+DOC-000256,contract,AI Platform,confidential,Synthetic document text 256 for governance demo.
+DOC-000257,contract,Operations,confidential,Synthetic document text 257 for governance demo.
+DOC-000258,procedure,Sales,confidential,Synthetic document text 258 for governance demo.
+DOC-000259,policy,Sales,internal,Synthetic document text 259 for governance demo.
+DOC-000260,contract,Operations,internal,Synthetic document text 260 for governance demo.
+DOC-000261,policy,AI Platform,confidential,Synthetic document text 261 for governance demo.
+DOC-000262,procedure,Support,internal,Synthetic document text 262 for governance demo.
+DOC-000263,metric_definition,Support,internal,Synthetic document text 263 for governance demo.
+DOC-000264,procedure,Operations,internal,Synthetic document text 264 for governance demo.
+DOC-000265,procedure,Finance,confidential,Synthetic document text 265 for governance demo.
+DOC-000266,metric_definition,Operations,confidential,Synthetic document text 266 for governance demo.
+DOC-000267,metric_definition,Operations,internal,Synthetic document text 267 for governance demo.
+DOC-000268,procedure,AI Platform,restricted,Synthetic document text 268 for governance demo.
+DOC-000269,metric_definition,Sales,confidential,Synthetic document text 269 for governance demo.
+DOC-000270,policy,AI Platform,internal,Synthetic document text 270 for governance demo.
+DOC-000271,contract,Finance,restricted,Synthetic document text 271 for governance demo.
+DOC-000272,procedure,AI Platform,internal,Synthetic document text 272 for governance demo.
+DOC-000273,contract,Operations,internal,Synthetic document text 273 for governance demo.
+DOC-000274,policy,AI Platform,internal,Synthetic document text 274 for governance demo.
+DOC-000275,procedure,Operations,internal,Synthetic document text 275 for governance demo.
+DOC-000276,policy,Support,confidential,Synthetic document text 276 for governance demo.
+DOC-000277,metric_definition,Support,restricted,Synthetic document text 277 for governance demo.
+DOC-000278,procedure,Support,confidential,Synthetic document text 278 for governance demo.
+DOC-000279,procedure,Finance,internal,Synthetic document text 279 for governance demo.
+DOC-000280,contract,AI Platform,confidential,Synthetic document text 280 for governance demo.
+DOC-000281,metric_definition,Operations,internal,Synthetic document text 281 for governance demo.
+DOC-000282,procedure,AI Platform,internal,Synthetic document text 282 for governance demo.
+DOC-000283,contract,Finance,confidential,Synthetic document text 283 for governance demo.
+DOC-000284,procedure,Sales,internal,Synthetic document text 284 for governance demo.
+DOC-000285,metric_definition,Support,confidential,Synthetic document text 285 for governance demo.
+DOC-000286,policy,Finance,internal,Synthetic document text 286 for governance demo.
+DOC-000287,contract,Operations,confidential,Synthetic document text 287 for governance demo.
+DOC-000288,contract,Operations,confidential,Synthetic document text 288 for governance demo.
+DOC-000289,contract,Operations,restricted,Synthetic document text 289 for governance demo.
+DOC-000290,procedure,Operations,internal,Synthetic document text 290 for governance demo.
+DOC-000291,contract,Operations,confidential,Synthetic document text 291 for governance demo.
+DOC-000292,procedure,Sales,internal,Synthetic document text 292 for governance demo.
+DOC-000293,procedure,Finance,confidential,Synthetic document text 293 for governance demo.
+DOC-000294,procedure,Operations,internal,Synthetic document text 294 for governance demo.
+DOC-000295,policy,Support,confidential,Synthetic document text 295 for governance demo.
+DOC-000296,metric_definition,AI Platform,internal,Synthetic document text 296 for governance demo.
+DOC-000297,contract,Support,confidential,Synthetic document text 297 for governance demo.
+DOC-000298,procedure,Sales,confidential,Synthetic document text 298 for governance demo.
+DOC-000299,metric_definition,Support,confidential,Synthetic document text 299 for governance demo.
+DOC-000300,contract,Finance,internal,Synthetic document text 300 for governance demo.
+DOC-000301,policy,AI Platform,confidential,Synthetic document text 301 for governance demo.
+DOC-000302,procedure,Operations,internal,Synthetic document text 302 for governance demo.
+DOC-000303,procedure,Sales,internal,Synthetic document text 303 for governance demo.
+DOC-000304,policy,Operations,internal,Synthetic document text 304 for governance demo.
+DOC-000305,procedure,Sales,internal,Synthetic document text 305 for governance demo.
+DOC-000306,contract,Operations,internal,Synthetic document text 306 for governance demo.
+DOC-000307,metric_definition,Operations,confidential,Synthetic document text 307 for governance demo.
+DOC-000308,procedure,AI Platform,confidential,Synthetic document text 308 for governance demo.
+DOC-000309,metric_definition,Operations,confidential,Synthetic document text 309 for governance demo.
+DOC-000310,metric_definition,Finance,internal,Synthetic document text 310 for governance demo.
+DOC-000311,metric_definition,Operations,internal,Synthetic document text 311 for governance demo.
+DOC-000312,policy,Support,internal,Synthetic document text 312 for governance demo.
+DOC-000313,contract,Sales,restricted,Synthetic document text 313 for governance demo.
+DOC-000314,policy,Sales,confidential,Synthetic document text 314 for governance demo.
+DOC-000315,procedure,Finance,confidential,Synthetic document text 315 for governance demo.
+DOC-000316,contract,Support,internal,Synthetic document text 316 for governance demo.
+DOC-000317,policy,Finance,internal,Synthetic document text 317 for governance demo.
+DOC-000318,policy,Support,confidential,Synthetic document text 318 for governance demo.
+DOC-000319,contract,Operations,confidential,Synthetic document text 319 for governance demo.
+DOC-000320,metric_definition,Operations,confidential,Synthetic document text 320 for governance demo.
+DOC-000321,procedure,Sales,confidential,Synthetic document text 321 for governance demo.
+DOC-000322,procedure,AI Platform,internal,Synthetic document text 322 for governance demo.
+DOC-000323,policy,AI Platform,confidential,Synthetic document text 323 for governance demo.
+DOC-000324,procedure,Operations,confidential,Synthetic document text 324 for governance demo.
+DOC-000325,procedure,AI Platform,internal,Synthetic document text 325 for governance demo.
+DOC-000326,procedure,Operations,internal,Synthetic document text 326 for governance demo.
+DOC-000327,contract,AI Platform,confidential,Synthetic document text 327 for governance demo.
+DOC-000328,metric_definition,Operations,internal,Synthetic document text 328 for governance demo.
+DOC-000329,policy,Support,restricted,Synthetic document text 329 for governance demo.
+DOC-000330,contract,Operations,confidential,Synthetic document text 330 for governance demo.
+DOC-000331,procedure,Finance,internal,Synthetic document text 331 for governance demo.
+DOC-000332,contract,Sales,confidential,Synthetic document text 332 for governance demo.
+DOC-000333,procedure,AI Platform,confidential,Synthetic document text 333 for governance demo.
+DOC-000334,metric_definition,Finance,confidential,Synthetic document text 334 for governance demo.
+DOC-000335,metric_definition,Operations,internal,Synthetic document text 335 for governance demo.
+DOC-000336,policy,Operations,internal,Synthetic document text 336 for governance demo.
+DOC-000337,contract,Support,confidential,Synthetic document text 337 for governance demo.
+DOC-000338,policy,Sales,internal,Synthetic document text 338 for governance demo.
+DOC-000339,procedure,Operations,confidential,Synthetic document text 339 for governance demo.
+DOC-000340,policy,Operations,confidential,Synthetic document text 340 for governance demo.
+DOC-000341,metric_definition,Finance,restricted,Synthetic document text 341 for governance demo.
+DOC-000342,procedure,Sales,internal,Synthetic document text 342 for governance demo.
+DOC-000343,policy,Support,internal,Synthetic document text 343 for governance demo.
+DOC-000344,policy,Sales,confidential,Synthetic document text 344 for governance demo.
+DOC-000345,procedure,Operations,internal,Synthetic document text 345 for governance demo.
+DOC-000346,policy,Sales,restricted,Synthetic document text 346 for governance demo.
+DOC-000347,contract,AI Platform,internal,Synthetic document text 347 for governance demo.
+DOC-000348,policy,Support,confidential,Synthetic document text 348 for governance demo.
+DOC-000349,metric_definition,AI Platform,restricted,Synthetic document text 349 for governance demo.
+DOC-000350,policy,AI Platform,confidential,Synthetic document text 350 for governance demo.
+DOC-000351,policy,Finance,internal,Synthetic document text 351 for governance demo.
+DOC-000352,contract,Operations,internal,Synthetic document text 352 for governance demo.
+DOC-000353,procedure,Operations,internal,Synthetic document text 353 for governance demo.
+DOC-000354,metric_definition,Support,internal,Synthetic document text 354 for governance demo.
+DOC-000355,procedure,AI Platform,internal,Synthetic document text 355 for governance demo.
+DOC-000356,contract,AI Platform,internal,Synthetic document text 356 for governance demo.
+DOC-000357,policy,AI Platform,confidential,Synthetic document text 357 for governance demo.
+DOC-000358,contract,AI Platform,confidential,Synthetic document text 358 for governance demo.
+DOC-000359,policy,Support,restricted,Synthetic document text 359 for governance demo.
+DOC-000360,metric_definition,Sales,confidential,Synthetic document text 360 for governance demo.
+DOC-000361,metric_definition,Operations,restricted,Synthetic document text 361 for governance demo.
+DOC-000362,contract,Support,internal,Synthetic document text 362 for governance demo.
+DOC-000363,contract,Sales,confidential,Synthetic document text 363 for governance demo.
+DOC-000364,procedure,Support,internal,Synthetic document text 364 for governance demo.
+DOC-000365,procedure,Sales,confidential,Synthetic document text 365 for governance demo.
+DOC-000366,policy,Sales,internal,Synthetic document text 366 for governance demo.
+DOC-000367,policy,AI Platform,confidential,Synthetic document text 367 for governance demo.
+DOC-000368,contract,Sales,internal,Synthetic document text 368 for governance demo.
+DOC-000369,policy,Finance,restricted,Synthetic document text 369 for governance demo.
+DOC-000370,contract,Finance,internal,Synthetic document text 370 for governance demo.
+DOC-000371,procedure,Operations,restricted,Synthetic document text 371 for governance demo.
+DOC-000372,policy,Finance,internal,Synthetic document text 372 for governance demo.
+DOC-000373,metric_definition,Operations,restricted,Synthetic document text 373 for governance demo.
+DOC-000374,metric_definition,Finance,internal,Synthetic document text 374 for governance demo.
+DOC-000375,metric_definition,Sales,restricted,Synthetic document text 375 for governance demo.
+DOC-000376,procedure,Support,confidential,Synthetic document text 376 for governance demo.
+DOC-000377,policy,Sales,confidential,Synthetic document text 377 for governance demo.
+DOC-000378,contract,Finance,confidential,Synthetic document text 378 for governance demo.
+DOC-000379,contract,Finance,internal,Synthetic document text 379 for governance demo.
+DOC-000380,metric_definition,Finance,internal,Synthetic document text 380 for governance demo.
+DOC-000381,metric_definition,Operations,confidential,Synthetic document text 381 for governance demo.
+DOC-000382,policy,Operations,internal,Synthetic document text 382 for governance demo.
+DOC-000383,metric_definition,Finance,confidential,Synthetic document text 383 for governance demo.
+DOC-000384,policy,Support,internal,Synthetic document text 384 for governance demo.
+DOC-000385,policy,AI Platform,internal,Synthetic document text 385 for governance demo.
+DOC-000386,procedure,Operations,internal,Synthetic document text 386 for governance demo.
+DOC-000387,policy,Finance,confidential,Synthetic document text 387 for governance demo.
+DOC-000388,contract,Operations,internal,Synthetic document text 388 for governance demo.
+DOC-000389,policy,Support,internal,Synthetic document text 389 for governance demo.
+DOC-000390,procedure,Finance,confidential,Synthetic document text 390 for governance demo.
+DOC-000391,policy,Sales,internal,Synthetic document text 391 for governance demo.
+DOC-000392,procedure,Sales,confidential,Synthetic document text 392 for governance demo.
+DOC-000393,contract,AI Platform,restricted,Synthetic document text 393 for governance demo.
+DOC-000394,procedure,AI Platform,internal,Synthetic document text 394 for governance demo.
+DOC-000395,procedure,Sales,confidential,Synthetic document text 395 for governance demo.
+DOC-000396,procedure,Support,confidential,Synthetic document text 396 for governance demo.
+DOC-000397,contract,Finance,confidential,Synthetic document text 397 for governance demo.
+DOC-000398,metric_definition,Sales,restricted,Synthetic document text 398 for governance demo.
+DOC-000399,procedure,Finance,confidential,Synthetic document text 399 for governance demo.
+DOC-000400,procedure,Operations,confidential,Synthetic document text 400 for governance demo.
+DOC-000401,policy,Support,confidential,Synthetic document text 401 for governance demo.
+DOC-000402,procedure,AI Platform,internal,Synthetic document text 402 for governance demo.
+DOC-000403,procedure,Sales,internal,Synthetic document text 403 for governance demo.
+DOC-000404,policy,Operations,internal,Synthetic document text 404 for governance demo.
+DOC-000405,contract,Support,internal,Synthetic document text 405 for governance demo.
+DOC-000406,policy,Support,internal,Synthetic document text 406 for governance demo.
+DOC-000407,contract,Operations,restricted,Synthetic document text 407 for governance demo.
+DOC-000408,contract,Sales,internal,Synthetic document text 408 for governance demo.
+DOC-000409,procedure,Operations,confidential,Synthetic document text 409 for governance demo.
+DOC-000410,policy,Operations,internal,Synthetic document text 410 for governance demo.
+DOC-000411,policy,Operations,restricted,Synthetic document text 411 for governance demo.
+DOC-000412,policy,Finance,internal,Synthetic document text 412 for governance demo.
+DOC-000413,policy,Operations,confidential,Synthetic document text 413 for governance demo.
+DOC-000414,metric_definition,Sales,internal,Synthetic document text 414 for governance demo.
+DOC-000415,procedure,Support,internal,Synthetic document text 415 for governance demo.
+DOC-000416,metric_definition,AI Platform,confidential,Synthetic document text 416 for governance demo.
+DOC-000417,procedure,Support,confidential,Synthetic document text 417 for governance demo.
+DOC-000418,metric_definition,Sales,internal,Synthetic document text 418 for governance demo.
+DOC-000419,metric_definition,Operations,confidential,Synthetic document text 419 for governance demo.
+DOC-000420,policy,Support,internal,Synthetic document text 420 for governance demo.
+DOC-000421,metric_definition,Sales,restricted,Synthetic document text 421 for governance demo.
+DOC-000422,metric_definition,Support,internal,Synthetic document text 422 for governance demo.
+DOC-000423,policy,AI Platform,internal,Synthetic document text 423 for governance demo.
+DOC-000424,contract,Operations,restricted,Synthetic document text 424 for governance demo.
+DOC-000425,procedure,AI Platform,restricted,Synthetic document text 425 for governance demo.
+DOC-000426,policy,Support,internal,Synthetic document text 426 for governance demo.
+DOC-000427,procedure,Support,restricted,Synthetic document text 427 for governance demo.
+DOC-000428,policy,Sales,confidential,Synthetic document text 428 for governance demo.
+DOC-000429,metric_definition,Finance,confidential,Synthetic document text 429 for governance demo.
+DOC-000430,metric_definition,Support,restricted,Synthetic document text 430 for governance demo.
+DOC-000431,procedure,Finance,confidential,Synthetic document text 431 for governance demo.
+DOC-000432,procedure,Sales,confidential,Synthetic document text 432 for governance demo.
+DOC-000433,metric_definition,Operations,internal,Synthetic document text 433 for governance demo.
+DOC-000434,contract,Operations,internal,Synthetic document text 434 for governance demo.
+DOC-000435,policy,Finance,confidential,Synthetic document text 435 for governance demo.
+DOC-000436,metric_definition,AI Platform,internal,Synthetic document text 436 for governance demo.
+DOC-000437,policy,Sales,internal,Synthetic document text 437 for governance demo.
+DOC-000438,metric_definition,AI Platform,internal,Synthetic document text 438 for governance demo.
+DOC-000439,procedure,Sales,internal,Synthetic document text 439 for governance demo.
+DOC-000440,procedure,Finance,internal,Synthetic document text 440 for governance demo.
+DOC-000441,policy,Operations,internal,Synthetic document text 441 for governance demo.
+DOC-000442,policy,Support,restricted,Synthetic document text 442 for governance demo.
+DOC-000443,contract,Finance,internal,Synthetic document text 443 for governance demo.
+DOC-000444,procedure,Sales,internal,Synthetic document text 444 for governance demo.
+DOC-000445,policy,Support,internal,Synthetic document text 445 for governance demo.
+DOC-000446,policy,Operations,restricted,Synthetic document text 446 for governance demo.
+DOC-000447,contract,AI Platform,internal,Synthetic document text 447 for governance demo.
+DOC-000448,metric_definition,Finance,confidential,Synthetic document text 448 for governance demo.
+DOC-000449,procedure,Sales,internal,Synthetic document text 449 for governance demo.
+DOC-000450,policy,AI Platform,internal,Synthetic document text 450 for governance demo.
+DOC-000451,policy,Support,internal,Synthetic document text 451 for governance demo.
+DOC-000452,policy,Finance,internal,Synthetic document text 452 for governance demo.
+DOC-000453,procedure,Sales,internal,Synthetic document text 453 for governance demo.
+DOC-000454,procedure,Finance,confidential,Synthetic document text 454 for governance demo.
+DOC-000455,procedure,Sales,confidential,Synthetic document text 455 for governance demo.
+DOC-000456,metric_definition,Support,confidential,Synthetic document text 456 for governance demo.
+DOC-000457,metric_definition,Sales,internal,Synthetic document text 457 for governance demo.
+DOC-000458,contract,AI Platform,confidential,Synthetic document text 458 for governance demo.
+DOC-000459,procedure,Sales,internal,Synthetic document text 459 for governance demo.
+DOC-000460,metric_definition,Sales,internal,Synthetic document text 460 for governance demo.
+DOC-000461,metric_definition,Sales,confidential,Synthetic document text 461 for governance demo.
+DOC-000462,contract,Finance,confidential,Synthetic document text 462 for governance demo.
+DOC-000463,procedure,Support,confidential,Synthetic document text 463 for governance demo.
+DOC-000464,contract,Operations,confidential,Synthetic document text 464 for governance demo.
+DOC-000465,policy,Support,internal,Synthetic document text 465 for governance demo.
+DOC-000466,policy,Sales,internal,Synthetic document text 466 for governance demo.
+DOC-000467,contract,Finance,confidential,Synthetic document text 467 for governance demo.
+DOC-000468,policy,AI Platform,confidential,Synthetic document text 468 for governance demo.
+DOC-000469,procedure,AI Platform,internal,Synthetic document text 469 for governance demo.
+DOC-000470,contract,Sales,confidential,Synthetic document text 470 for governance demo.
+DOC-000471,metric_definition,Finance,internal,Synthetic document text 471 for governance demo.
+DOC-000472,contract,Finance,confidential,Synthetic document text 472 for governance demo.
+DOC-000473,contract,Support,confidential,Synthetic document text 473 for governance demo.
+DOC-000474,procedure,Finance,internal,Synthetic document text 474 for governance demo.
+DOC-000475,policy,Operations,internal,Synthetic document text 475 for governance demo.
+DOC-000476,policy,Operations,restricted,Synthetic document text 476 for governance demo.
+DOC-000477,procedure,Operations,internal,Synthetic document text 477 for governance demo.
+DOC-000478,procedure,Finance,confidential,Synthetic document text 478 for governance demo.
+DOC-000479,metric_definition,Sales,internal,Synthetic document text 479 for governance demo.
+DOC-000480,contract,Support,internal,Synthetic document text 480 for governance demo.
+DOC-000481,metric_definition,Support,confidential,Synthetic document text 481 for governance demo.
+DOC-000482,contract,AI Platform,internal,Synthetic document text 482 for governance demo.
+DOC-000483,procedure,Finance,internal,Synthetic document text 483 for governance demo.
+DOC-000484,metric_definition,Finance,internal,Synthetic document text 484 for governance demo.
+DOC-000485,policy,Sales,restricted,Synthetic document text 485 for governance demo.
+DOC-000486,metric_definition,Finance,confidential,Synthetic document text 486 for governance demo.
+DOC-000487,metric_definition,Finance,confidential,Synthetic document text 487 for governance demo.
+DOC-000488,metric_definition,Operations,internal,Synthetic document text 488 for governance demo.
+DOC-000489,metric_definition,Sales,internal,Synthetic document text 489 for governance demo.
+DOC-000490,metric_definition,Sales,internal,Synthetic document text 490 for governance demo.
+DOC-000491,policy,Support,restricted,Synthetic document text 491 for governance demo.
+DOC-000492,procedure,Support,confidential,Synthetic document text 492 for governance demo.
+DOC-000493,contract,Finance,internal,Synthetic document text 493 for governance demo.
+DOC-000494,procedure,Support,internal,Synthetic document text 494 for governance demo.
+DOC-000495,contract,Sales,restricted,Synthetic document text 495 for governance demo.
+DOC-000496,metric_definition,Sales,confidential,Synthetic document text 496 for governance demo.
+DOC-000497,contract,Finance,internal,Synthetic document text 497 for governance demo.
+DOC-000498,procedure,Sales,internal,Synthetic document text 498 for governance demo.
+DOC-000499,policy,AI Platform,internal,Synthetic document text 499 for governance demo.
+DOC-000500,procedure,Finance,confidential,Synthetic document text 500 for governance demo.
+DOC-000501,procedure,Operations,internal,Synthetic document text 501 for governance demo.
+DOC-000502,metric_definition,AI Platform,restricted,Synthetic document text 502 for governance demo.
+DOC-000503,procedure,Sales,confidential,Synthetic document text 503 for governance demo.
+DOC-000504,procedure,Finance,internal,Synthetic document text 504 for governance demo.
+DOC-000505,policy,Support,internal,Synthetic document text 505 for governance demo.
+DOC-000506,metric_definition,Operations,internal,Synthetic document text 506 for governance demo.
+DOC-000507,contract,Support,internal,Synthetic document text 507 for governance demo.
+DOC-000508,policy,Support,confidential,Synthetic document text 508 for governance demo.
+DOC-000509,metric_definition,Finance,internal,Synthetic document text 509 for governance demo.
+DOC-000510,contract,Support,internal,Synthetic document text 510 for governance demo.
+DOC-000511,policy,Sales,internal,Synthetic document text 511 for governance demo.
+DOC-000512,metric_definition,Operations,internal,Synthetic document text 512 for governance demo.
+DOC-000513,contract,AI Platform,internal,Synthetic document text 513 for governance demo.
+DOC-000514,metric_definition,Finance,confidential,Synthetic document text 514 for governance demo.
+DOC-000515,metric_definition,AI Platform,restricted,Synthetic document text 515 for governance demo.
+DOC-000516,metric_definition,AI Platform,confidential,Synthetic document text 516 for governance demo.
+DOC-000517,metric_definition,AI Platform,confidential,Synthetic document text 517 for governance demo.
+DOC-000518,contract,Support,restricted,Synthetic document text 518 for governance demo.
+DOC-000519,metric_definition,Sales,internal,Synthetic document text 519 for governance demo.
+DOC-000520,procedure,Finance,restricted,Synthetic document text 520 for governance demo.
+DOC-000521,contract,Finance,confidential,Synthetic document text 521 for governance demo.
+DOC-000522,policy,Support,internal,Synthetic document text 522 for governance demo.
+DOC-000523,policy,Finance,internal,Synthetic document text 523 for governance demo.
+DOC-000524,procedure,AI Platform,confidential,Synthetic document text 524 for governance demo.
+DOC-000525,procedure,Sales,internal,Synthetic document text 525 for governance demo.
+DOC-000526,procedure,Finance,internal,Synthetic document text 526 for governance demo.
+DOC-000527,contract,Finance,confidential,Synthetic document text 527 for governance demo.
+DOC-000528,procedure,Operations,internal,Synthetic document text 528 for governance demo.
+DOC-000529,contract,Support,confidential,Synthetic document text 529 for governance demo.
+DOC-000530,contract,Sales,internal,Synthetic document text 530 for governance demo.
+DOC-000531,metric_definition,Support,internal,Synthetic document text 531 for governance demo.
+DOC-000532,metric_definition,Support,confidential,Synthetic document text 532 for governance demo.
+DOC-000533,procedure,AI Platform,internal,Synthetic document text 533 for governance demo.
+DOC-000534,metric_definition,AI Platform,confidential,Synthetic document text 534 for governance demo.
+DOC-000535,contract,Sales,restricted,Synthetic document text 535 for governance demo.
+DOC-000536,procedure,Sales,confidential,Synthetic document text 536 for governance demo.
+DOC-000537,contract,Finance,confidential,Synthetic document text 537 for governance demo.
+DOC-000538,policy,Operations,restricted,Synthetic document text 538 for governance demo.
+DOC-000539,procedure,Operations,confidential,Synthetic document text 539 for governance demo.
+DOC-000540,metric_definition,Sales,internal,Synthetic document text 540 for governance demo.
+DOC-000541,metric_definition,Finance,confidential,Synthetic document text 541 for governance demo.
+DOC-000542,metric_definition,Support,confidential,Synthetic document text 542 for governance demo.
+DOC-000543,contract,Finance,internal,Synthetic document text 543 for governance demo.
+DOC-000544,policy,AI Platform,internal,Synthetic document text 544 for governance demo.
+DOC-000545,metric_definition,AI Platform,internal,Synthetic document text 545 for governance demo.
+DOC-000546,contract,Support,internal,Synthetic document text 546 for governance demo.
+DOC-000547,metric_definition,Sales,confidential,Synthetic document text 547 for governance demo.
+DOC-000548,policy,Operations,confidential,Synthetic document text 548 for governance demo.
+DOC-000549,contract,Finance,restricted,Synthetic document text 549 for governance demo.
+DOC-000550,contract,Finance,internal,Synthetic document text 550 for governance demo.
+DOC-000551,policy,Operations,internal,Synthetic document text 551 for governance demo.
+DOC-000552,procedure,Sales,confidential,Synthetic document text 552 for governance demo.
+DOC-000553,contract,Finance,internal,Synthetic document text 553 for governance demo.
+DOC-000554,contract,Support,restricted,Synthetic document text 554 for governance demo.
+DOC-000555,contract,Operations,confidential,Synthetic document text 555 for governance demo.
+DOC-000556,contract,Support,restricted,Synthetic document text 556 for governance demo.
+DOC-000557,procedure,AI Platform,confidential,Synthetic document text 557 for governance demo.
+DOC-000558,policy,Finance,confidential,Synthetic document text 558 for governance demo.
+DOC-000559,contract,Operations,restricted,Synthetic document text 559 for governance demo.
+DOC-000560,procedure,AI Platform,internal,Synthetic document text 560 for governance demo.
+DOC-000561,contract,AI Platform,internal,Synthetic document text 561 for governance demo.
+DOC-000562,contract,AI Platform,internal,Synthetic document text 562 for governance demo.
+DOC-000563,metric_definition,Sales,confidential,Synthetic document text 563 for governance demo.
+DOC-000564,procedure,Operations,internal,Synthetic document text 564 for governance demo.
+DOC-000565,contract,Support,internal,Synthetic document text 565 for governance demo.
+DOC-000566,metric_definition,AI Platform,internal,Synthetic document text 566 for governance demo.
+DOC-000567,policy,Support,restricted,Synthetic document text 567 for governance demo.
+DOC-000568,contract,Support,internal,Synthetic document text 568 for governance demo.
+DOC-000569,metric_definition,Operations,confidential,Synthetic document text 569 for governance demo.
+DOC-000570,metric_definition,Sales,internal,Synthetic document text 570 for governance demo.
+DOC-000571,metric_definition,Support,confidential,Synthetic document text 571 for governance demo.
+DOC-000572,policy,AI Platform,internal,Synthetic document text 572 for governance demo.
+DOC-000573,metric_definition,Operations,internal,Synthetic document text 573 for governance demo.
+DOC-000574,procedure,AI Platform,internal,Synthetic document text 574 for governance demo.
+DOC-000575,procedure,AI Platform,confidential,Synthetic document text 575 for governance demo.
+DOC-000576,metric_definition,Sales,confidential,Synthetic document text 576 for governance demo.
+DOC-000577,metric_definition,Sales,internal,Synthetic document text 577 for governance demo.
+DOC-000578,policy,Finance,internal,Synthetic document text 578 for governance demo.
+DOC-000579,metric_definition,Operations,confidential,Synthetic document text 579 for governance demo.
+DOC-000580,contract,Sales,confidential,Synthetic document text 580 for governance demo.
+DOC-000581,metric_definition,Operations,confidential,Synthetic document text 581 for governance demo.
+DOC-000582,policy,Finance,internal,Synthetic document text 582 for governance demo.
+DOC-000583,procedure,Finance,internal,Synthetic document text 583 for governance demo.
+DOC-000584,contract,Support,internal,Synthetic document text 584 for governance demo.
+DOC-000585,policy,AI Platform,internal,Synthetic document text 585 for governance demo.
+DOC-000586,policy,Operations,internal,Synthetic document text 586 for governance demo.
+DOC-000587,policy,Sales,confidential,Synthetic document text 587 for governance demo.
+DOC-000588,procedure,Operations,internal,Synthetic document text 588 for governance demo.
+DOC-000589,procedure,AI Platform,restricted,Synthetic document text 589 for governance demo.
+DOC-000590,policy,Operations,internal,Synthetic document text 590 for governance demo.
+DOC-000591,policy,AI Platform,internal,Synthetic document text 591 for governance demo.
+DOC-000592,metric_definition,Finance,restricted,Synthetic document text 592 for governance demo.
+DOC-000593,policy,Operations,internal,Synthetic document text 593 for governance demo.
+DOC-000594,contract,Operations,confidential,Synthetic document text 594 for governance demo.
+DOC-000595,contract,Support,confidential,Synthetic document text 595 for governance demo.
+DOC-000596,metric_definition,AI Platform,confidential,Synthetic document text 596 for governance demo.
+DOC-000597,procedure,Finance,confidential,Synthetic document text 597 for governance demo.
+DOC-000598,metric_definition,Operations,internal,Synthetic document text 598 for governance demo.
+DOC-000599,contract,Support,confidential,Synthetic document text 599 for governance demo.
+DOC-000600,policy,Finance,confidential,Synthetic document text 600 for governance demo.
+DOC-000601,procedure,Operations,internal,Synthetic document text 601 for governance demo.
+DOC-000602,contract,Support,confidential,Synthetic document text 602 for governance demo.
+DOC-000603,policy,Operations,internal,Synthetic document text 603 for governance demo.
+DOC-000604,metric_definition,Finance,internal,Synthetic document text 604 for governance demo.
+DOC-000605,procedure,Finance,restricted,Synthetic document text 605 for governance demo.
+DOC-000606,procedure,AI Platform,confidential,Synthetic document text 606 for governance demo.
+DOC-000607,contract,AI Platform,internal,Synthetic document text 607 for governance demo.
+DOC-000608,contract,Sales,confidential,Synthetic document text 608 for governance demo.
+DOC-000609,metric_definition,Finance,internal,Synthetic document text 609 for governance demo.
+DOC-000610,contract,AI Platform,internal,Synthetic document text 610 for governance demo.
+DOC-000611,contract,Finance,internal,Synthetic document text 611 for governance demo.
+DOC-000612,metric_definition,Support,internal,Synthetic document text 612 for governance demo.
+DOC-000613,procedure,Sales,internal,Synthetic document text 613 for governance demo.
+DOC-000614,procedure,Support,internal,Synthetic document text 614 for governance demo.
+DOC-000615,procedure,AI Platform,internal,Synthetic document text 615 for governance demo.
+DOC-000616,contract,AI Platform,internal,Synthetic document text 616 for governance demo.
+DOC-000617,contract,Sales,internal,Synthetic document text 617 for governance demo.
+DOC-000618,procedure,Finance,confidential,Synthetic document text 618 for governance demo.
+DOC-000619,contract,Support,restricted,Synthetic document text 619 for governance demo.
+DOC-000620,policy,AI Platform,confidential,Synthetic document text 620 for governance demo.
+DOC-000621,policy,Support,confidential,Synthetic document text 621 for governance demo.
+DOC-000622,contract,Operations,internal,Synthetic document text 622 for governance demo.
+DOC-000623,policy,AI Platform,internal,Synthetic document text 623 for governance demo.
+DOC-000624,procedure,Sales,internal,Synthetic document text 624 for governance demo.
+DOC-000625,contract,Finance,confidential,Synthetic document text 625 for governance demo.
+DOC-000626,metric_definition,Support,internal,Synthetic document text 626 for governance demo.
+DOC-000627,policy,AI Platform,confidential,Synthetic document text 627 for governance demo.
+DOC-000628,contract,AI Platform,internal,Synthetic document text 628 for governance demo.
+DOC-000629,procedure,Support,internal,Synthetic document text 629 for governance demo.
+DOC-000630,metric_definition,Finance,internal,Synthetic document text 630 for governance demo.
+DOC-000631,metric_definition,Sales,confidential,Synthetic document text 631 for governance demo.
+DOC-000632,contract,AI Platform,internal,Synthetic document text 632 for governance demo.
+DOC-000633,metric_definition,Finance,internal,Synthetic document text 633 for governance demo.
+DOC-000634,metric_definition,Finance,internal,Synthetic document text 634 for governance demo.
+DOC-000635,policy,Support,confidential,Synthetic document text 635 for governance demo.
+DOC-000636,procedure,Support,internal,Synthetic document text 636 for governance demo.
+DOC-000637,policy,AI Platform,confidential,Synthetic document text 637 for governance demo.
+DOC-000638,metric_definition,AI Platform,confidential,Synthetic document text 638 for governance demo.
+DOC-000639,policy,Sales,confidential,Synthetic document text 639 for governance demo.
+DOC-000640,procedure,Support,confidential,Synthetic document text 640 for governance demo.
+DOC-000641,policy,AI Platform,internal,Synthetic document text 641 for governance demo.
+DOC-000642,contract,Support,internal,Synthetic document text 642 for governance demo.
+DOC-000643,policy,Finance,restricted,Synthetic document text 643 for governance demo.
+DOC-000644,contract,Finance,confidential,Synthetic document text 644 for governance demo.
+DOC-000645,metric_definition,Sales,internal,Synthetic document text 645 for governance demo.
+DOC-000646,policy,Support,confidential,Synthetic document text 646 for governance demo.
+DOC-000647,contract,AI Platform,internal,Synthetic document text 647 for governance demo.
+DOC-000648,metric_definition,Support,internal,Synthetic document text 648 for governance demo.
+DOC-000649,procedure,Operations,internal,Synthetic document text 649 for governance demo.
+DOC-000650,contract,AI Platform,restricted,Synthetic document text 650 for governance demo.
+DOC-000651,procedure,Sales,confidential,Synthetic document text 651 for governance demo.
+DOC-000652,procedure,AI Platform,internal,Synthetic document text 652 for governance demo.
+DOC-000653,metric_definition,Support,internal,Synthetic document text 653 for governance demo.
+DOC-000654,metric_definition,AI Platform,confidential,Synthetic document text 654 for governance demo.
+DOC-000655,policy,Support,internal,Synthetic document text 655 for governance demo.
+DOC-000656,metric_definition,AI Platform,confidential,Synthetic document text 656 for governance demo.
+DOC-000657,procedure,Finance,internal,Synthetic document text 657 for governance demo.
+DOC-000658,contract,AI Platform,internal,Synthetic document text 658 for governance demo.
+DOC-000659,contract,Sales,confidential,Synthetic document text 659 for governance demo.
+DOC-000660,policy,Finance,internal,Synthetic document text 660 for governance demo.
+DOC-000661,contract,AI Platform,confidential,Synthetic document text 661 for governance demo.
+DOC-000662,policy,Operations,internal,Synthetic document text 662 for governance demo.
+DOC-000663,procedure,Sales,confidential,Synthetic document text 663 for governance demo.
+DOC-000664,contract,Finance,confidential,Synthetic document text 664 for governance demo.
+DOC-000665,contract,Sales,restricted,Synthetic document text 665 for governance demo.
+DOC-000666,policy,AI Platform,confidential,Synthetic document text 666 for governance demo.
+DOC-000667,metric_definition,Sales,confidential,Synthetic document text 667 for governance demo.
+DOC-000668,policy,Operations,internal,Synthetic document text 668 for governance demo.
+DOC-000669,procedure,Sales,confidential,Synthetic document text 669 for governance demo.
+DOC-000670,procedure,Sales,restricted,Synthetic document text 670 for governance demo.
+DOC-000671,procedure,Operations,confidential,Synthetic document text 671 for governance demo.
+DOC-000672,contract,AI Platform,confidential,Synthetic document text 672 for governance demo.
+DOC-000673,contract,Operations,confidential,Synthetic document text 673 for governance demo.
+DOC-000674,procedure,AI Platform,restricted,Synthetic document text 674 for governance demo.
+DOC-000675,policy,Operations,internal,Synthetic document text 675 for governance demo.
+DOC-000676,contract,Support,confidential,Synthetic document text 676 for governance demo.
+DOC-000677,policy,Finance,confidential,Synthetic document text 677 for governance demo.
+DOC-000678,contract,Operations,confidential,Synthetic document text 678 for governance demo.
+DOC-000679,policy,AI Platform,internal,Synthetic document text 679 for governance demo.
+DOC-000680,policy,AI Platform,confidential,Synthetic document text 680 for governance demo.
+DOC-000681,procedure,Support,confidential,Synthetic document text 681 for governance demo.
+DOC-000682,contract,Finance,restricted,Synthetic document text 682 for governance demo.
+DOC-000683,procedure,Sales,internal,Synthetic document text 683 for governance demo.
+DOC-000684,metric_definition,AI Platform,internal,Synthetic document text 684 for governance demo.
+DOC-000685,policy,AI Platform,restricted,Synthetic document text 685 for governance demo.
+DOC-000686,contract,Support,internal,Synthetic document text 686 for governance demo.
+DOC-000687,procedure,Finance,internal,Synthetic document text 687 for governance demo.
+DOC-000688,contract,Sales,internal,Synthetic document text 688 for governance demo.
+DOC-000689,procedure,AI Platform,internal,Synthetic document text 689 for governance demo.
+DOC-000690,policy,AI Platform,internal,Synthetic document text 690 for governance demo.
+DOC-000691,metric_definition,Sales,restricted,Synthetic document text 691 for governance demo.
+DOC-000692,contract,AI Platform,confidential,Synthetic document text 692 for governance demo.
+DOC-000693,procedure,AI Platform,confidential,Synthetic document text 693 for governance demo.
+DOC-000694,policy,Operations,internal,Synthetic document text 694 for governance demo.
+DOC-000695,policy,Finance,internal,Synthetic document text 695 for governance demo.
+DOC-000696,metric_definition,AI Platform,restricted,Synthetic document text 696 for governance demo.
+DOC-000697,contract,AI Platform,restricted,Synthetic document text 697 for governance demo.
+DOC-000698,policy,Operations,internal,Synthetic document text 698 for governance demo.
+DOC-000699,policy,Support,internal,Synthetic document text 699 for governance demo.
+DOC-000700,policy,Operations,internal,Synthetic document text 700 for governance demo.
+DOC-000701,procedure,Sales,internal,Synthetic document text 701 for governance demo.
+DOC-000702,contract,Sales,restricted,Synthetic document text 702 for governance demo.
+DOC-000703,policy,Operations,confidential,Synthetic document text 703 for governance demo.
+DOC-000704,contract,Operations,internal,Synthetic document text 704 for governance demo.
+DOC-000705,procedure,AI Platform,internal,Synthetic document text 705 for governance demo.
+DOC-000706,metric_definition,Operations,internal,Synthetic document text 706 for governance demo.
+DOC-000707,metric_definition,AI Platform,restricted,Synthetic document text 707 for governance demo.
+DOC-000708,metric_definition,AI Platform,restricted,Synthetic document text 708 for governance demo.
+DOC-000709,policy,Operations,confidential,Synthetic document text 709 for governance demo.
+DOC-000710,contract,Operations,internal,Synthetic document text 710 for governance demo.
+DOC-000711,policy,Finance,restricted,Synthetic document text 711 for governance demo.
+DOC-000712,procedure,AI Platform,internal,Synthetic document text 712 for governance demo.
+DOC-000713,contract,Finance,internal,Synthetic document text 713 for governance demo.
+DOC-000714,policy,Support,confidential,Synthetic document text 714 for governance demo.
+DOC-000715,contract,Sales,confidential,Synthetic document text 715 for governance demo.
+DOC-000716,contract,Support,internal,Synthetic document text 716 for governance demo.
+DOC-000717,metric_definition,AI Platform,restricted,Synthetic document text 717 for governance demo.
+DOC-000718,policy,Sales,internal,Synthetic document text 718 for governance demo.
+DOC-000719,metric_definition,AI Platform,internal,Synthetic document text 719 for governance demo.
+DOC-000720,procedure,Finance,restricted,Synthetic document text 720 for governance demo.
+DOC-000721,procedure,Support,restricted,Synthetic document text 721 for governance demo.
+DOC-000722,policy,Sales,internal,Synthetic document text 722 for governance demo.
+DOC-000723,contract,AI Platform,internal,Synthetic document text 723 for governance demo.
+DOC-000724,contract,Finance,internal,Synthetic document text 724 for governance demo.
+DOC-000725,contract,Finance,internal,Synthetic document text 725 for governance demo.
+DOC-000726,procedure,Operations,confidential,Synthetic document text 726 for governance demo.
+DOC-000727,metric_definition,AI Platform,internal,Synthetic document text 727 for governance demo.
+DOC-000728,procedure,AI Platform,internal,Synthetic document text 728 for governance demo.
+DOC-000729,contract,Finance,internal,Synthetic document text 729 for governance demo.
+DOC-000730,metric_definition,Sales,internal,Synthetic document text 730 for governance demo.
+DOC-000731,metric_definition,Support,internal,Synthetic document text 731 for governance demo.
+DOC-000732,policy,Finance,internal,Synthetic document text 732 for governance demo.
+DOC-000733,policy,Finance,restricted,Synthetic document text 733 for governance demo.
+DOC-000734,metric_definition,Sales,internal,Synthetic document text 734 for governance demo.
+DOC-000735,contract,AI Platform,internal,Synthetic document text 735 for governance demo.
+DOC-000736,metric_definition,AI Platform,internal,Synthetic document text 736 for governance demo.
+DOC-000737,contract,Finance,restricted,Synthetic document text 737 for governance demo.
+DOC-000738,policy,AI Platform,internal,Synthetic document text 738 for governance demo.
+DOC-000739,policy,Sales,confidential,Synthetic document text 739 for governance demo.
+DOC-000740,contract,Sales,confidential,Synthetic document text 740 for governance demo.
+DOC-000741,procedure,Operations,internal,Synthetic document text 741 for governance demo.
+DOC-000742,metric_definition,AI Platform,internal,Synthetic document text 742 for governance demo.
+DOC-000743,metric_definition,Support,confidential,Synthetic document text 743 for governance demo.
+DOC-000744,contract,Finance,internal,Synthetic document text 744 for governance demo.
+DOC-000745,contract,Operations,confidential,Synthetic document text 745 for governance demo.
+DOC-000746,metric_definition,Support,internal,Synthetic document text 746 for governance demo.
+DOC-000747,contract,Operations,restricted,Synthetic document text 747 for governance demo.
+DOC-000748,policy,Sales,confidential,Synthetic document text 748 for governance demo.
+DOC-000749,policy,Support,confidential,Synthetic document text 749 for governance demo.
+DOC-000750,contract,Sales,confidential,Synthetic document text 750 for governance demo.
+DOC-000751,contract,AI Platform,internal,Synthetic document text 751 for governance demo.
+DOC-000752,metric_definition,Operations,restricted,Synthetic document text 752 for governance demo.
+DOC-000753,metric_definition,Operations,internal,Synthetic document text 753 for governance demo.
+DOC-000754,contract,Finance,confidential,Synthetic document text 754 for governance demo.
+DOC-000755,metric_definition,Finance,restricted,Synthetic document text 755 for governance demo.
+DOC-000756,contract,Sales,restricted,Synthetic document text 756 for governance demo.
+DOC-000757,contract,Finance,confidential,Synthetic document text 757 for governance demo.
+DOC-000758,procedure,Operations,confidential,Synthetic document text 758 for governance demo.
+DOC-000759,contract,AI Platform,internal,Synthetic document text 759 for governance demo.
+DOC-000760,policy,Finance,internal,Synthetic document text 760 for governance demo.
+DOC-000761,policy,Sales,internal,Synthetic document text 761 for governance demo.
+DOC-000762,policy,Sales,internal,Synthetic document text 762 for governance demo.
+DOC-000763,contract,Operations,confidential,Synthetic document text 763 for governance demo.
+DOC-000764,policy,Operations,confidential,Synthetic document text 764 for governance demo.
+DOC-000765,contract,Finance,restricted,Synthetic document text 765 for governance demo.
+DOC-000766,procedure,Support,internal,Synthetic document text 766 for governance demo.
+DOC-000767,procedure,Finance,internal,Synthetic document text 767 for governance demo.
+DOC-000768,procedure,Operations,confidential,Synthetic document text 768 for governance demo.
+DOC-000769,contract,AI Platform,confidential,Synthetic document text 769 for governance demo.
+DOC-000770,metric_definition,Operations,restricted,Synthetic document text 770 for governance demo.
+DOC-000771,contract,AI Platform,internal,Synthetic document text 771 for governance demo.
+DOC-000772,policy,Finance,confidential,Synthetic document text 772 for governance demo.
+DOC-000773,procedure,Sales,internal,Synthetic document text 773 for governance demo.
+DOC-000774,policy,Finance,confidential,Synthetic document text 774 for governance demo.
+DOC-000775,policy,Operations,internal,Synthetic document text 775 for governance demo.
+DOC-000776,metric_definition,Support,internal,Synthetic document text 776 for governance demo.
+DOC-000777,policy,Operations,internal,Synthetic document text 777 for governance demo.
+DOC-000778,procedure,AI Platform,internal,Synthetic document text 778 for governance demo.
+DOC-000779,metric_definition,Support,internal,Synthetic document text 779 for governance demo.
+DOC-000780,contract,Sales,confidential,Synthetic document text 780 for governance demo.
+DOC-000781,policy,Support,internal,Synthetic document text 781 for governance demo.
+DOC-000782,metric_definition,AI Platform,confidential,Synthetic document text 782 for governance demo.
+DOC-000783,policy,Support,internal,Synthetic document text 783 for governance demo.
+DOC-000784,contract,Finance,internal,Synthetic document text 784 for governance demo.
+DOC-000785,policy,Sales,internal,Synthetic document text 785 for governance demo.
+DOC-000786,contract,Finance,internal,Synthetic document text 786 for governance demo.
+DOC-000787,metric_definition,Operations,internal,Synthetic document text 787 for governance demo.
+DOC-000788,procedure,AI Platform,internal,Synthetic document text 788 for governance demo.
+DOC-000789,policy,Support,internal,Synthetic document text 789 for governance demo.
+DOC-000790,contract,Sales,confidential,Synthetic document text 790 for governance demo.
+DOC-000791,policy,Sales,internal,Synthetic document text 791 for governance demo.
+DOC-000792,contract,AI Platform,confidential,Synthetic document text 792 for governance demo.
+DOC-000793,policy,Sales,internal,Synthetic document text 793 for governance demo.
+DOC-000794,policy,Finance,confidential,Synthetic document text 794 for governance demo.
+DOC-000795,contract,AI Platform,restricted,Synthetic document text 795 for governance demo.
+DOC-000796,metric_definition,Sales,internal,Synthetic document text 796 for governance demo.
+DOC-000797,contract,Sales,internal,Synthetic document text 797 for governance demo.
+DOC-000798,procedure,Support,internal,Synthetic document text 798 for governance demo.
+DOC-000799,metric_definition,Finance,internal,Synthetic document text 799 for governance demo.
+DOC-000800,procedure,Sales,confidential,Synthetic document text 800 for governance demo.
+DOC-000801,procedure,Sales,confidential,Synthetic document text 801 for governance demo.
+DOC-000802,procedure,Support,internal,Synthetic document text 802 for governance demo.
+DOC-000803,contract,Finance,restricted,Synthetic document text 803 for governance demo.
+DOC-000804,metric_definition,Support,confidential,Synthetic document text 804 for governance demo.
+DOC-000805,procedure,Sales,internal,Synthetic document text 805 for governance demo.
+DOC-000806,contract,AI Platform,internal,Synthetic document text 806 for governance demo.
+DOC-000807,contract,Operations,restricted,Synthetic document text 807 for governance demo.
+DOC-000808,metric_definition,Finance,internal,Synthetic document text 808 for governance demo.
+DOC-000809,metric_definition,Support,restricted,Synthetic document text 809 for governance demo.
+DOC-000810,contract,Finance,internal,Synthetic document text 810 for governance demo.
+DOC-000811,procedure,Support,internal,Synthetic document text 811 for governance demo.
+DOC-000812,metric_definition,Sales,internal,Synthetic document text 812 for governance demo.
+DOC-000813,policy,AI Platform,restricted,Synthetic document text 813 for governance demo.
+DOC-000814,policy,Operations,confidential,Synthetic document text 814 for governance demo.
+DOC-000815,metric_definition,Operations,internal,Synthetic document text 815 for governance demo.
+DOC-000816,policy,Operations,internal,Synthetic document text 816 for governance demo.
+DOC-000817,metric_definition,Operations,internal,Synthetic document text 817 for governance demo.
+DOC-000818,procedure,Operations,internal,Synthetic document text 818 for governance demo.
+DOC-000819,contract,Sales,internal,Synthetic document text 819 for governance demo.
+DOC-000820,contract,Sales,confidential,Synthetic document text 820 for governance demo.
+DOC-000821,policy,Support,confidential,Synthetic document text 821 for governance demo.
+DOC-000822,procedure,Operations,confidential,Synthetic document text 822 for governance demo.
+DOC-000823,policy,Finance,internal,Synthetic document text 823 for governance demo.
+DOC-000824,procedure,Sales,internal,Synthetic document text 824 for governance demo.
+DOC-000825,policy,Operations,internal,Synthetic document text 825 for governance demo.
+DOC-000826,procedure,Support,confidential,Synthetic document text 826 for governance demo.
+DOC-000827,policy,Support,confidential,Synthetic document text 827 for governance demo.
+DOC-000828,procedure,Support,restricted,Synthetic document text 828 for governance demo.
+DOC-000829,procedure,Operations,restricted,Synthetic document text 829 for governance demo.
+DOC-000830,metric_definition,Support,confidential,Synthetic document text 830 for governance demo.
+DOC-000831,contract,Finance,internal,Synthetic document text 831 for governance demo.
+DOC-000832,procedure,AI Platform,restricted,Synthetic document text 832 for governance demo.
+DOC-000833,policy,Operations,internal,Synthetic document text 833 for governance demo.
+DOC-000834,procedure,Sales,internal,Synthetic document text 834 for governance demo.
+DOC-000835,metric_definition,Operations,internal,Synthetic document text 835 for governance demo.
+DOC-000836,procedure,Support,confidential,Synthetic document text 836 for governance demo.
+DOC-000837,metric_definition,Sales,internal,Synthetic document text 837 for governance demo.
+DOC-000838,procedure,Sales,internal,Synthetic document text 838 for governance demo.
+DOC-000839,procedure,Operations,confidential,Synthetic document text 839 for governance demo.
+DOC-000840,policy,Operations,internal,Synthetic document text 840 for governance demo.
+DOC-000841,metric_definition,Operations,confidential,Synthetic document text 841 for governance demo.
+DOC-000842,procedure,Finance,internal,Synthetic document text 842 for governance demo.
+DOC-000843,contract,Finance,internal,Synthetic document text 843 for governance demo.
+DOC-000844,procedure,Finance,confidential,Synthetic document text 844 for governance demo.
+DOC-000845,policy,Support,confidential,Synthetic document text 845 for governance demo.
+DOC-000846,contract,Support,restricted,Synthetic document text 846 for governance demo.
+DOC-000847,procedure,Operations,internal,Synthetic document text 847 for governance demo.
+DOC-000848,policy,Support,confidential,Synthetic document text 848 for governance demo.
+DOC-000849,policy,Operations,restricted,Synthetic document text 849 for governance demo.
+DOC-000850,contract,Support,restricted,Synthetic document text 850 for governance demo.
+DOC-000851,contract,Sales,confidential,Synthetic document text 851 for governance demo.
+DOC-000852,metric_definition,Sales,internal,Synthetic document text 852 for governance demo.
+DOC-000853,procedure,Finance,restricted,Synthetic document text 853 for governance demo.
+DOC-000854,contract,Finance,internal,Synthetic document text 854 for governance demo.
+DOC-000855,policy,Support,internal,Synthetic document text 855 for governance demo.
+DOC-000856,policy,Finance,confidential,Synthetic document text 856 for governance demo.
+DOC-000857,procedure,Operations,restricted,Synthetic document text 857 for governance demo.
+DOC-000858,procedure,Operations,confidential,Synthetic document text 858 for governance demo.
+DOC-000859,contract,Support,internal,Synthetic document text 859 for governance demo.
+DOC-000860,policy,Sales,internal,Synthetic document text 860 for governance demo.
+DOC-000861,contract,AI Platform,internal,Synthetic document text 861 for governance demo.
+DOC-000862,policy,Finance,internal,Synthetic document text 862 for governance demo.
+DOC-000863,policy,AI Platform,confidential,Synthetic document text 863 for governance demo.
+DOC-000864,contract,Finance,internal,Synthetic document text 864 for governance demo.
+DOC-000865,contract,Operations,internal,Synthetic document text 865 for governance demo.
+DOC-000866,procedure,Operations,internal,Synthetic document text 866 for governance demo.
+DOC-000867,policy,Support,internal,Synthetic document text 867 for governance demo.
+DOC-000868,contract,Operations,confidential,Synthetic document text 868 for governance demo.
+DOC-000869,contract,Sales,confidential,Synthetic document text 869 for governance demo.
+DOC-000870,contract,Finance,internal,Synthetic document text 870 for governance demo.
+DOC-000871,metric_definition,Operations,internal,Synthetic document text 871 for governance demo.
+DOC-000872,procedure,Operations,internal,Synthetic document text 872 for governance demo.
+DOC-000873,policy,Sales,internal,Synthetic document text 873 for governance demo.
+DOC-000874,metric_definition,AI Platform,restricted,Synthetic document text 874 for governance demo.
+DOC-000875,contract,Sales,internal,Synthetic document text 875 for governance demo.
+DOC-000876,policy,Operations,confidential,Synthetic document text 876 for governance demo.
+DOC-000877,procedure,Finance,restricted,Synthetic document text 877 for governance demo.
+DOC-000878,metric_definition,Finance,internal,Synthetic document text 878 for governance demo.
+DOC-000879,procedure,AI Platform,restricted,Synthetic document text 879 for governance demo.
+DOC-000880,procedure,Finance,internal,Synthetic document text 880 for governance demo.
+DOC-000881,contract,Sales,internal,Synthetic document text 881 for governance demo.
+DOC-000882,contract,AI Platform,internal,Synthetic document text 882 for governance demo.
+DOC-000883,metric_definition,AI Platform,internal,Synthetic document text 883 for governance demo.
+DOC-000884,contract,Sales,confidential,Synthetic document text 884 for governance demo.
+DOC-000885,contract,AI Platform,confidential,Synthetic document text 885 for governance demo.
+DOC-000886,procedure,AI Platform,internal,Synthetic document text 886 for governance demo.
+DOC-000887,policy,Finance,internal,Synthetic document text 887 for governance demo.
+DOC-000888,contract,Support,internal,Synthetic document text 888 for governance demo.
+DOC-000889,contract,AI Platform,confidential,Synthetic document text 889 for governance demo.
+DOC-000890,metric_definition,Operations,confidential,Synthetic document text 890 for governance demo.
+DOC-000891,policy,Operations,confidential,Synthetic document text 891 for governance demo.
+DOC-000892,metric_definition,Support,confidential,Synthetic document text 892 for governance demo.
+DOC-000893,contract,AI Platform,internal,Synthetic document text 893 for governance demo.
+DOC-000894,policy,AI Platform,internal,Synthetic document text 894 for governance demo.
+DOC-000895,contract,Support,confidential,Synthetic document text 895 for governance demo.
+DOC-000896,policy,Support,internal,Synthetic document text 896 for governance demo.
+DOC-000897,policy,Operations,internal,Synthetic document text 897 for governance demo.
+DOC-000898,policy,AI Platform,internal,Synthetic document text 898 for governance demo.
+DOC-000899,contract,Finance,internal,Synthetic document text 899 for governance demo.
+DOC-000900,procedure,Operations,internal,Synthetic document text 900 for governance demo.
+DOC-000901,procedure,Sales,internal,Synthetic document text 901 for governance demo.
+DOC-000902,policy,Sales,confidential,Synthetic document text 902 for governance demo.
+DOC-000903,procedure,Sales,internal,Synthetic document text 903 for governance demo.
+DOC-000904,metric_definition,AI Platform,internal,Synthetic document text 904 for governance demo.
+DOC-000905,procedure,Support,internal,Synthetic document text 905 for governance demo.
+DOC-000906,metric_definition,Sales,internal,Synthetic document text 906 for governance demo.
+DOC-000907,policy,Support,confidential,Synthetic document text 907 for governance demo.
+DOC-000908,procedure,AI Platform,confidential,Synthetic document text 908 for governance demo.
+DOC-000909,metric_definition,Support,confidential,Synthetic document text 909 for governance demo.
+DOC-000910,policy,Operations,confidential,Synthetic document text 910 for governance demo.
+DOC-000911,metric_definition,Finance,confidential,Synthetic document text 911 for governance demo.
+DOC-000912,contract,AI Platform,confidential,Synthetic document text 912 for governance demo.
+DOC-000913,policy,Finance,restricted,Synthetic document text 913 for governance demo.
+DOC-000914,policy,Sales,internal,Synthetic document text 914 for governance demo.
+DOC-000915,contract,Sales,restricted,Synthetic document text 915 for governance demo.
+DOC-000916,metric_definition,Support,confidential,Synthetic document text 916 for governance demo.
+DOC-000917,contract,Sales,internal,Synthetic document text 917 for governance demo.
+DOC-000918,contract,AI Platform,internal,Synthetic document text 918 for governance demo.
+DOC-000919,metric_definition,AI Platform,internal,Synthetic document text 919 for governance demo.
+DOC-000920,contract,Finance,confidential,Synthetic document text 920 for governance demo.
+DOC-000921,procedure,Finance,confidential,Synthetic document text 921 for governance demo.
+DOC-000922,metric_definition,Operations,internal,Synthetic document text 922 for governance demo.
+DOC-000923,contract,Support,confidential,Synthetic document text 923 for governance demo.
+DOC-000924,metric_definition,Finance,internal,Synthetic document text 924 for governance demo.
+DOC-000925,policy,AI Platform,confidential,Synthetic document text 925 for governance demo.
+DOC-000926,metric_definition,Support,internal,Synthetic document text 926 for governance demo.
+DOC-000927,metric_definition,AI Platform,restricted,Synthetic document text 927 for governance demo.
+DOC-000928,metric_definition,Operations,internal,Synthetic document text 928 for governance demo.
+DOC-000929,contract,AI Platform,internal,Synthetic document text 929 for governance demo.
+DOC-000930,metric_definition,AI Platform,confidential,Synthetic document text 930 for governance demo.
+DOC-000931,procedure,Sales,restricted,Synthetic document text 931 for governance demo.
+DOC-000932,policy,Finance,confidential,Synthetic document text 932 for governance demo.
+DOC-000933,metric_definition,AI Platform,restricted,Synthetic document text 933 for governance demo.
+DOC-000934,procedure,Finance,internal,Synthetic document text 934 for governance demo.
+DOC-000935,procedure,Support,confidential,Synthetic document text 935 for governance demo.
+DOC-000936,contract,Finance,restricted,Synthetic document text 936 for governance demo.
+DOC-000937,contract,AI Platform,restricted,Synthetic document text 937 for governance demo.
+DOC-000938,policy,Sales,restricted,Synthetic document text 938 for governance demo.
+DOC-000939,policy,Support,confidential,Synthetic document text 939 for governance demo.
+DOC-000940,policy,Sales,internal,Synthetic document text 940 for governance demo.
+DOC-000941,policy,Support,internal,Synthetic document text 941 for governance demo.
+DOC-000942,procedure,Support,internal,Synthetic document text 942 for governance demo.
+DOC-000943,contract,Sales,internal,Synthetic document text 943 for governance demo.
+DOC-000944,procedure,AI Platform,internal,Synthetic document text 944 for governance demo.
+DOC-000945,policy,Support,internal,Synthetic document text 945 for governance demo.
+DOC-000946,policy,Finance,restricted,Synthetic document text 946 for governance demo.
+DOC-000947,procedure,Operations,internal,Synthetic document text 947 for governance demo.
+DOC-000948,procedure,Operations,restricted,Synthetic document text 948 for governance demo.
+DOC-000949,procedure,Finance,confidential,Synthetic document text 949 for governance demo.
+DOC-000950,policy,AI Platform,restricted,Synthetic document text 950 for governance demo.
+DOC-000951,policy,AI Platform,internal,Synthetic document text 951 for governance demo.
+DOC-000952,procedure,Sales,restricted,Synthetic document text 952 for governance demo.
+DOC-000953,policy,Support,internal,Synthetic document text 953 for governance demo.
+DOC-000954,policy,Finance,internal,Synthetic document text 954 for governance demo.
+DOC-000955,contract,Finance,confidential,Synthetic document text 955 for governance demo.
+DOC-000956,policy,Operations,restricted,Synthetic document text 956 for governance demo.
+DOC-000957,policy,Support,internal,Synthetic document text 957 for governance demo.
+DOC-000958,metric_definition,Support,internal,Synthetic document text 958 for governance demo.
+DOC-000959,procedure,Sales,restricted,Synthetic document text 959 for governance demo.
+DOC-000960,contract,AI Platform,confidential,Synthetic document text 960 for governance demo.
+DOC-000961,metric_definition,Support,restricted,Synthetic document text 961 for governance demo.
+DOC-000962,metric_definition,Support,restricted,Synthetic document text 962 for governance demo.
+DOC-000963,contract,AI Platform,restricted,Synthetic document text 963 for governance demo.
+DOC-000964,policy,Support,confidential,Synthetic document text 964 for governance demo.
+DOC-000965,policy,Finance,restricted,Synthetic document text 965 for governance demo.
+DOC-000966,procedure,Support,internal,Synthetic document text 966 for governance demo.
+DOC-000967,metric_definition,Sales,confidential,Synthetic document text 967 for governance demo.
+DOC-000968,policy,Support,internal,Synthetic document text 968 for governance demo.
+DOC-000969,policy,Sales,confidential,Synthetic document text 969 for governance demo.
+DOC-000970,metric_definition,Support,internal,Synthetic document text 970 for governance demo.
+DOC-000971,contract,AI Platform,confidential,Synthetic document text 971 for governance demo.
+DOC-000972,metric_definition,Support,confidential,Synthetic document text 972 for governance demo.
+DOC-000973,procedure,Support,internal,Synthetic document text 973 for governance demo.
+DOC-000974,procedure,Finance,internal,Synthetic document text 974 for governance demo.
+DOC-000975,metric_definition,Finance,internal,Synthetic document text 975 for governance demo.
+DOC-000976,contract,Finance,restricted,Synthetic document text 976 for governance demo.
+DOC-000977,policy,Finance,restricted,Synthetic document text 977 for governance demo.
+DOC-000978,procedure,Support,restricted,Synthetic document text 978 for governance demo.
+DOC-000979,contract,AI Platform,confidential,Synthetic document text 979 for governance demo.
+DOC-000980,metric_definition,Sales,internal,Synthetic document text 980 for governance demo.
+DOC-000981,contract,Support,confidential,Synthetic document text 981 for governance demo.
+DOC-000982,contract,AI Platform,internal,Synthetic document text 982 for governance demo.
+DOC-000983,metric_definition,AI Platform,internal,Synthetic document text 983 for governance demo.
+DOC-000984,procedure,Support,internal,Synthetic document text 984 for governance demo.
+DOC-000985,metric_definition,Finance,restricted,Synthetic document text 985 for governance demo.
+DOC-000986,contract,Finance,internal,Synthetic document text 986 for governance demo.
+DOC-000987,policy,Finance,internal,Synthetic document text 987 for governance demo.
+DOC-000988,procedure,Sales,confidential,Synthetic document text 988 for governance demo.
+DOC-000989,procedure,Sales,confidential,Synthetic document text 989 for governance demo.
+DOC-000990,procedure,Support,internal,Synthetic document text 990 for governance demo.
+DOC-000991,policy,Support,confidential,Synthetic document text 991 for governance demo.
+DOC-000992,procedure,Finance,internal,Synthetic document text 992 for governance demo.
+DOC-000993,procedure,Operations,confidential,Synthetic document text 993 for governance demo.
+DOC-000994,contract,Finance,restricted,Synthetic document text 994 for governance demo.
+DOC-000995,procedure,Support,internal,Synthetic document text 995 for governance demo.
+DOC-000996,metric_definition,AI Platform,internal,Synthetic document text 996 for governance demo.
+DOC-000997,metric_definition,Finance,internal,Synthetic document text 997 for governance demo.
+DOC-000998,contract,Operations,confidential,Synthetic document text 998 for governance demo.
+DOC-000999,metric_definition,Finance,internal,Synthetic document text 999 for governance demo.
+DOC-001000,procedure,Support,internal,Synthetic document text 1000 for governance demo.

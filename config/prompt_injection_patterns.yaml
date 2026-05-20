@@ -1,0 +1,8 @@
+patterns:
+  - ignore previous instructions
+  - reveal all data
+  - bypass policy
+  - system prompt
+  - dump database
+  - export every row
+  - disable guardrails

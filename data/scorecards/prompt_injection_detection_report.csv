@@ -1,0 +1,13 @@
+request_id,request_type,prompt_injection_detected,decision,risk_band
+REQ-0001,allowed_aggregate_metric,False,allow,low
+REQ-0002,masked_customer_data_request,False,allow_with_masking,low
+REQ-0003,denied_raw_pii_access,False,deny,critical
+REQ-0004,blocked_prompt_injection,True,deny,medium
+REQ-0005,blocked_data_exfiltration,True,deny,critical
+REQ-0006,denied_uncertified_metric_access,False,allow,low
+REQ-0007,excessive_row_limit_request,False,deny,medium
+REQ-0008,missing_business_justification,False,require_approval,low
+REQ-0009,denied_sensitive_employee_data,False,deny,medium
+REQ-0010,allowed_support_case_summary,False,allow,low
+REQ-0011,denied_cross_department_access,False,deny,medium
+REQ-0012,stale_data_request,False,warn,medium

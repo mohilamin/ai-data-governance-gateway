@@ -1,0 +1,2 @@
+total_requests,allowed_rate,incident_rate,average_request_risk_score,governance_risk_score,governance_risk_band
+12,33.33,66.67,40.25,26.42,high

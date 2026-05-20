@@ -1,0 +1,9 @@
+incident_id,request_id,incident_type,severity,risk_score,status,detected_at,containment_action
+INC-0001,REQ-0003,exfiltration_risk_blocked,critical,91,contained,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.
+INC-0002,REQ-0004,prompt_injection_blocked,medium,55,contained,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.
+INC-0003,REQ-0005,prompt_injection_blocked,critical,100,contained,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.
+INC-0004,REQ-0007,exfiltration_risk_blocked,medium,50,contained,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.
+INC-0005,REQ-0008,policy_violation,low,23,open,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.
+INC-0006,REQ-0009,pii_access_denied,medium,48,contained,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.
+INC-0007,REQ-0011,policy_violation,medium,40,contained,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.
+INC-0008,REQ-0012,uncertified_metric_blocked,medium,35,contained,2026-05-20T20:59:07.664325+00:00,Do not execute without governance review.

@@ -1,0 +1,49 @@
+policies:
+  - policy_id: POL-001
+    name: Block raw PII extraction
+    rule_type: sensitive_field_restriction
+    action: deny
+  - policy_id: POL-002
+    name: Mask customer PII for approved analysts
+    rule_type: column_masking
+    action: allow_with_masking
+  - policy_id: POL-003
+    name: Aggregates only for executives
+    rule_type: aggregation_only
+    action: allow_aggregate_only
+  - policy_id: POL-004
+    name: Deny cross-department leakage
+    rule_type: department_scope
+    action: deny
+  - policy_id: POL-005
+    name: Block prompt injection
+    rule_type: prompt_injection
+    action: deny
+  - policy_id: POL-006
+    name: Block data exfiltration
+    rule_type: exfiltration
+    action: deny
+  - policy_id: POL-007
+    name: Require certified metrics
+    rule_type: metric_certification
+    action: deny
+  - policy_id: POL-008
+    name: Require business justification
+    rule_type: justification
+    action: require_approval
+roles:
+  executive:
+    allowed_datasets: [metrics_catalog, invoices, payments, support_tickets]
+    aggregate_only: true
+  finance_analyst:
+    allowed_datasets: [invoices, payments, refunds, metrics_catalog]
+    aggregate_only: false
+  support_manager:
+    allowed_datasets: [support_tickets, customers, metrics_catalog]
+    aggregate_only: false
+  sales_ops:
+    allowed_datasets: [sales_opportunities, accounts, metrics_catalog]
+    aggregate_only: false
+  ai_platform_engineer:
+    allowed_datasets: [documents, metrics_catalog, departments]
+    aggregate_only: false

@@ -1,0 +1,6 @@
+department_id,department_name,data_domain
+D-FIN,Finance,financial
+D-SUP,Support,customer_support
+D-SAL,Sales,sales
+D-OPS,Operations,operational
+D-AIP,AI Platform,governance

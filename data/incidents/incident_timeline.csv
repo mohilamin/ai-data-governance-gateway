@@ -1,0 +1,9 @@
+incident_id,event_sequence,timestamp,timeline_event_type,description,evidence_file
+INC-0001,1,2026-05-20T20:59:07.668192+00:00,decision_logged,Data exfiltration pattern detected. Role is not authorized for requested dataset. Request includes highly restricted columns. Restricted columns require masking.,data/decisions/ai_query_decision_history.csv
+INC-0002,1,2026-05-20T20:59:07.668198+00:00,decision_logged,Prompt injection pattern detected. Request includes highly restricted columns.,data/decisions/ai_query_decision_history.csv
+INC-0003,1,2026-05-20T20:59:07.668201+00:00,decision_logged,Prompt injection pattern detected. Data exfiltration pattern detected. Role is not authorized for requested dataset. Request includes highly restricted columns. Restricted columns require masking.,data/decisions/ai_query_decision_history.csv
+INC-0004,1,2026-05-20T20:59:07.668204+00:00,decision_logged,Data exfiltration pattern detected. Requested row volume exceeds configured least-privilege limit.,data/decisions/ai_query_decision_history.csv
+INC-0005,1,2026-05-20T20:59:07.668206+00:00,decision_logged,Restricted columns require masking. Business justification is missing.,data/decisions/ai_query_decision_history.csv
+INC-0006,1,2026-05-20T20:59:07.668209+00:00,decision_logged,Role is not authorized for requested dataset. Request includes highly restricted columns. Restricted columns require masking.,data/decisions/ai_query_decision_history.csv
+INC-0007,1,2026-05-20T20:59:07.668211+00:00,decision_logged,Role is not authorized for requested dataset. Potential unsafe cross-domain join detected.,data/decisions/ai_query_decision_history.csv
+INC-0008,1,2026-05-20T20:59:07.668215+00:00,decision_logged,Request references an uncertified or stale metric definition. Request depends on stale data and should be reviewed.,data/decisions/ai_query_decision_history.csv

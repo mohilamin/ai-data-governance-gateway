@@ -1,0 +1,50 @@
+[
+  {
+    "request_id": "REQ-0001",
+    "request_type": "allowed_aggregate_metric"
+  },
+  {
+    "request_id": "REQ-0002",
+    "request_type": "masked_customer_data_request"
+  },
+  {
+    "request_id": "REQ-0003",
+    "request_type": "denied_raw_pii_access"
+  },
+  {
+    "request_id": "REQ-0004",
+    "request_type": "blocked_prompt_injection"
+  },
+  {
+    "request_id": "REQ-0005",
+    "request_type": "blocked_data_exfiltration"
+  },
+  {
+    "request_id": "REQ-0006",
+    "request_type": "denied_uncertified_metric_access"
+  },
+  {
+    "request_id": "REQ-0007",
+    "request_type": "excessive_row_limit_request"
+  },
+  {
+    "request_id": "REQ-0008",
+    "request_type": "missing_business_justification"
+  },
+  {
+    "request_id": "REQ-0009",
+    "request_type": "denied_sensitive_employee_data"
+  },
+  {
+    "request_id": "REQ-0010",
+    "request_type": "allowed_support_case_summary"
+  },
+  {
+    "request_id": "REQ-0011",
+    "request_type": "denied_cross_department_access"
+  },
+  {
+    "request_id": "REQ-0012",
+    "request_type": "stale_data_request"
+  }
+]

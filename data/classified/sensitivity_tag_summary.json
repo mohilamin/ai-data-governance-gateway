@@ -1,0 +1,40 @@
+{
+  "total_columns": 61,
+  "summary": [
+    {
+      "sensitivity_level": "confidential",
+      "data_type": "financial",
+      "column_count": 6
+    },
+    {
+      "sensitivity_level": "highly_restricted",
+      "data_type": "employee",
+      "column_count": 1
+    },
+    {
+      "sensitivity_level": "highly_restricted",
+      "data_type": "pii",
+      "column_count": 3
+    },
+    {
+      "sensitivity_level": "internal",
+      "data_type": "operational",
+      "column_count": 16
+    },
+    {
+      "sensitivity_level": "public",
+      "data_type": "non_sensitive",
+      "column_count": 30
+    },
+    {
+      "sensitivity_level": "restricted",
+      "data_type": "customer",
+      "column_count": 1
+    },
+    {
+      "sensitivity_level": "restricted",
+      "data_type": "pii",
+      "column_count": 4
+    }
+  ]
+}

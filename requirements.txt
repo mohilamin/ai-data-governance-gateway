@@ -1,0 +1,12 @@
+pandas
+numpy
+duckdb
+pydantic
+pyyaml
+fastapi
+httpx
+uvicorn
+streamlit
+pytest
+ruff
+python-dotenv

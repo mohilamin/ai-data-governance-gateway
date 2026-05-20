@@ -1,0 +1,8 @@
+{
+  "total_requests": 12,
+  "allowed_rate": 33.33,
+  "incident_rate": 66.67,
+  "average_request_risk_score": 40.25,
+  "governance_risk_score": 26.42,
+  "governance_risk_band": "high"
+}

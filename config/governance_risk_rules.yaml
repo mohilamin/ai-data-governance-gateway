@@ -1,0 +1,14 @@
+weights:
+  sensitive_column: 20
+  prompt_injection: 35
+  exfiltration: 35
+  cross_department: 20
+  excessive_rows: 15
+  uncertified_metric: 25
+  missing_justification: 15
+  stale_data: 10
+risk_bands:
+  low: 0
+  medium: 35
+  high: 65
+  critical: 85

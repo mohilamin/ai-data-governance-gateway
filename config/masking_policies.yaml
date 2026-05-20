@@ -1,0 +1,9 @@
+masking:
+  fake_email: email
+  fake_phone: phone
+  fake_ssn: ssn
+  fake_account_number: account_number
+  fake_payment_token: token
+  fake_address: address
+  salary_band: salary_band
+  support_case_notes: free_text

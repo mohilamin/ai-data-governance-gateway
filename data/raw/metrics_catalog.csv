@@ -1,0 +1,5 @@
+metric_name,certification_status,owner_department,freshness_status
+net_revenue,certified,Finance,fresh
+payment_success_rate,certified,Finance,fresh
+support_sla_rate,certified,Support,fresh
+pipeline_value,draft,Sales,stale

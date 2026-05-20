@@ -1,0 +1,6 @@
+request_id,customer_id,fake_email,fake_phone,customer_segment
+REQ-0002,CUST-000001,m***@synthetic.example,***-***-0001,enterprise
+REQ-0002,CUST-000002,m***@synthetic.example,***-***-0002,small_business
+REQ-0002,CUST-000003,m***@synthetic.example,***-***-0003,small_business
+REQ-0002,CUST-000004,m***@synthetic.example,***-***-0004,small_business
+REQ-0002,CUST-000005,m***@synthetic.example,***-***-0005,mid_market

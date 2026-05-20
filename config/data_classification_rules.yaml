@@ -1,0 +1,26 @@
+sensitivity_levels:
+  public: 0
+  internal: 1
+  confidential: 2
+  restricted: 3
+  highly_restricted: 4
+patterns:
+  highly_restricted:
+    - fake_ssn
+    - fake_payment_token
+    - fake_account_number
+    - salary_band
+  restricted:
+    - fake_email
+    - fake_phone
+    - fake_address
+    - support_case_notes
+  confidential:
+    - invoice_amount
+    - payment_amount
+    - churn_risk_score
+    - fraud_risk_score
+  internal:
+    - status
+    - segment
+    - department

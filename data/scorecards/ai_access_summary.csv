@@ -1,0 +1,2 @@
+total_requests,allowed_requests,blocked_or_review_requests,average_risk_score,critical_risk_requests
+12,4,8,40.25,2

@@ -1,0 +1,37 @@
+{
+  "total_policy_triggers": 21,
+  "policies": [
+    {
+      "policy_id": "POL-001",
+      "violation_or_trigger_count": 4
+    },
+    {
+      "policy_id": "POL-002",
+      "violation_or_trigger_count": 5
+    },
+    {
+      "policy_id": "POL-003",
+      "violation_or_trigger_count": 0
+    },
+    {
+      "policy_id": "POL-004",
+      "violation_or_trigger_count": 4
+    },
+    {
+      "policy_id": "POL-005",
+      "violation_or_trigger_count": 2
+    },
+    {
+      "policy_id": "POL-006",
+      "violation_or_trigger_count": 3
+    },
+    {
+      "policy_id": "POL-007",
+      "violation_or_trigger_count": 2
+    },
+    {
+      "policy_id": "POL-008",
+      "violation_or_trigger_count": 1
+    }
+  ]
+}
