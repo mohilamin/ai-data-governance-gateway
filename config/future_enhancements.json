@@ -1,0 +1,31 @@
+{
+  "project_name": "ai-data-governance-gateway",
+  "enhancement_theme": "AI data access governance",
+  "future_enhancements": [
+    {
+      "name": "real identity provider integration",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "policy-as-code engine",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "approval workflow connector",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "SIEM audit export",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "RBAC and tenant-aware access",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    }
+  ]
+}
